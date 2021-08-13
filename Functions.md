@@ -7,10 +7,10 @@ A Litan can be declared as follows.
 
 Examples
 
-`function say(String message) -> Void {`
-`    ->ltn::println(message);`
-`    return; // optional`
-`}`
+```function say(String message) -> Void {
+    ->ltn::println(message);
+    return; // optional
+}```
 
 `
 `function add(Int a, Int b) -> Int {`
