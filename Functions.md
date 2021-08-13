@@ -5,7 +5,7 @@ function <Name> (<ParamType> <ParamName>, ...) -> <ReturnType> {
 } 
 ```
 
-Examples
+### Examples
 ```
 function say(String message) -> Void {
     ->ltn::println(message);
