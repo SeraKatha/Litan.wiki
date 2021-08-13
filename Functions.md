@@ -1,12 +1,11 @@
 A Litan can be declared as follows. 
-`function <Name> (<ParamType> <ParamName>, ...) -> <ReturnType> {
+```
+function <Name> (<ParamType> <ParamName>, ...) -> <ReturnType> {
     // something happens right here :)
 } 
-
-`
+```
 
 Examples
-
 ```
 function say(String message) -> Void {
     ->ltn::println(message);
