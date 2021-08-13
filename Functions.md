@@ -1,3 +1,4 @@
+### In General
 A Litan can be declared as follows. 
 ```
 function <Name> (<ParamType> <ParamName>, ...) -> <ReturnType> {
