@@ -1,5 +1,5 @@
 ### In General
-A Litan can be declared as follows. 
+A Litan function can be declared as follows. 
 ```
 function <Name> (<ParamType> <ParamName>, ...) -> <ReturnType> {
     // something happens right here :)
