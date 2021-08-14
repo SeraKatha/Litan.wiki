@@ -3,7 +3,7 @@ The conventional file extension are as follows:
 Stack allocated types
 | Datatype  | Description                                       |
 |-----------|---------------------------------------------------|
-| Raw       | 64-Bit on any type                                |
+| Raw       | 64-Bit of any type                                |
 | Int       | 64-Bit signed integer                             |
 | Bool      | Boolean castable to Int True = 1 and False = 0    |
 | Float     | 64-Bit floating point number (not ieee754)        |
