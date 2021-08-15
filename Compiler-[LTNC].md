@@ -10,7 +10,7 @@ struct SourcePair {
 A simple pair of source code ("source") and the corresponding name ("source name") like a file name or an generic for automatic generated code.
 The name has no other implications other than debug reasons. The name entered here is printed next to line number in case of errors.
 
-### compile(...)
+### ltn::c::Ltnc:compile(...)
 ```
 std::string compile(
     const std::vector<SourcePair> & sources,
