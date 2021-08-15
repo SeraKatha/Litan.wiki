@@ -18,8 +18,9 @@ std::string compile(
     bool silent,
     bool print) const;
 ```
+Takes source code and settings as parameters and returns human readable Litan assembly code.
 
-| Paramter | Description                                       |
+| Parameter | Description                                      |
 |----------|---------------------------------------------------|
 | sources  | List of source code and source name e.g. filename |
 | setting  | Compiler settings                                 |
