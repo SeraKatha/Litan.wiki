@@ -6,7 +6,7 @@ Stack allocated types
 | Raw       | 64-Bit of any type                                |
 | Int       | 64-Bit signed integer                             |
 | Bool      | Boolean castable to Int True = 1 and False = 0    |
-| Float     | 64-Bit floating point number (not ieee754)        |
+| Float     | 64-Bit floating point number (IEEE754 required)   |
 | Pointer   | 64-Bit id refering heap object of any type        |
 
 Heap allocated types
