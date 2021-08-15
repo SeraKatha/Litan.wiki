@@ -1,6 +1,6 @@
 # Interface
 
-### SourcePair 
+### ltn::c::Ltnc::SourcePair 
 ```
 struct SourcePair {
     std::string sourceName;
