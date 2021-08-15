@@ -5,4 +5,4 @@ Litan wiki and documentation
 * [Code Examples](Code-Examples)
 
 ## Library
-* [Ltnc][Compiler-\[LTNC\]]
+* [Ltnc][Compiler]
