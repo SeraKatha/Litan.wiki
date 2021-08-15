@@ -1,5 +1,7 @@
 Litan wiki and documentation
-### Topics
+### Language
 * [Datatypes](Datatypes)
 * [Functions](Functions)
 * [Code Examples](Code-Examples)
+
+## Library
