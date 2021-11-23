@@ -2,4 +2,4 @@ Litan wiki and documentation
 ### Language
 - [[Functions]]
 - [[Literals]]
-- [[Loop]]
+- [[Loops]]
