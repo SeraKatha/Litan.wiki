@@ -1,7 +1,7 @@
 ### Create a variable
 
-`var <name>`  
-`var <name> = <expression>`  
+`var <name>;`  
+`var <name> = <expression>;`  
 
 ##### Examples
 1) `var foo;` foo is default assigned to null.
