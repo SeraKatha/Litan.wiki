@@ -1,12 +1,13 @@
 # Functions
 A Litan function can be declared in the following form.
-The function main() without parameters is the starting point of a Litan program
 
 ```javascript
 function name(param1, ...) {  
     // Some code here  
 }
 ```
+
+The function main() without parameters is the starting point of a Litan program
 
 ### Examples
 ```javascript
