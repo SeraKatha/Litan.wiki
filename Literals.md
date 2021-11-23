@@ -5,4 +5,7 @@ In Litan you can declare a number of Literals.
 `42` `1337` `0` `-1`
 
 ### Floats (64-bit IEEE-754)
-'42.0' `4.6` `-1.5`
+`42.0` `4.6` `-1.5`
+
+### Strings
+`"Hello World"` `"Lorem impsum"`
