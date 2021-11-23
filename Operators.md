@@ -2,7 +2,7 @@
 `a + b`  
 
 ### a and b are ints
-Interger addition
+Integer addition
 
 ### a and b are floats
 Floating point addition
