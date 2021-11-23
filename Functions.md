@@ -32,4 +32,4 @@ A function is called with call operator `->`
 A Litan function can return a value with return statement.  
 `return <expression>;`
 
-If a function does not return anything null is returned at the end of the dunction by default.
+If a function does not return anything, null is returned at the end of the function by default.
