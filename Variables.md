@@ -8,10 +8,14 @@
 `var foo = 42;` foo is assigned to the int 42.  
 `var foo = "Hello World";` foo is assigned to the string "Hello World".  
 
+---
+
 ### Assign a Variable
 `<name> = <expression>;`
 ##### Examples
 `foo = 42;`
+
+--- 
 
 ### Use a variable
 The name of a variable can used in any expression to read the current value.
