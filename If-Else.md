@@ -1,13 +1,13 @@
 The if-else statement works similar to most other programming languages.
 
-```
+```javascript
 if(condition) {
     // some code
 }
 ```
 or
 
-```
+```javascript
 if(condition) {
     // some code
 }
