@@ -8,3 +8,4 @@ Litan wiki and documentation
 - [[Operators]]
 
 ### VM
+- [[Garbage Collection]]
