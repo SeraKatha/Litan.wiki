@@ -1,14 +1,14 @@
 In Litan you can use a number of different loops
 
 # While
-```
+```javascript
 while(codition) {
     // some code
 }
 ```
 
 # For (range version)
-```
+```javascript
 for i (0, 42) {
     // some code
 }
