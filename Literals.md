@@ -1,5 +1,5 @@
 # Literals
-In Litan you can declare a number of Literals.
+In Litan you can use a number of differnt literals.
 
 ---
 
