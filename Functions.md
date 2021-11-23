@@ -27,3 +27,9 @@ function main() {
 A function is called with call operator `->`
 
 `->foo(42, "Hello World")` The function foo is called with the parameters `42` and `"Hello World"`
+
+# Return
+A Litan function can return a value with return statement.  
+`return <expression>;`
+
+If a function does not return anything null is returned at the end of the dunction by default.
