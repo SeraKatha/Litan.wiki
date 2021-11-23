@@ -1,0 +1,1 @@
+The Litan language has a garbage collection. There is no need to free memory manually.
