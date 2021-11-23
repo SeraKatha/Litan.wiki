@@ -1,4 +1,3 @@
-# Literals
 In Litan you can use a number of differnt literals.
 
 ---
