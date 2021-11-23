@@ -7,7 +7,7 @@ while(codition) {
 }
 ```
 
-# For (index version)
+# For (range version)
 ```
 for i (0, 42) {
     // some code
