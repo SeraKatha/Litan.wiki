@@ -20,6 +20,8 @@ In Litan you can use a number of differnt literals.
 `\\` for \  
 `\"` for "
 
+--- 
+
 ### Arrays
 `[1, 2, 3, 4, 5]` `[["Hello", "World"], 1, 2, foo]`
 (foo is a previous declared variable)
