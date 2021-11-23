@@ -26,4 +26,4 @@ function main() {
 # Calls
 A function is called with call operator `->`
 
-`->foo(42, "Hello World")` The function foo is called with the paramters `42` and `"Hello World"`
+`->foo(42, "Hello World")` The function foo is called with the parameters `42` and `"Hello World"`
