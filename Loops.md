@@ -13,4 +13,4 @@ for i (0, 42) {
     // some code
 }
 ```
-"i" can be named named anything. A new variable wit theh name is declared in the scope of the loop.
+"i" can be named anything. A new variable wit the specified name is created in the scope of the loop.
