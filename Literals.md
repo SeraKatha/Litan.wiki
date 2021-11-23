@@ -9,3 +9,8 @@ In Litan you can declare a number of Literals.
 
 ### Strings
 `"Hello World"` `"Lorem impsum"`
+##### Escape sequences
+`\n` for newline
+`\t` for tab
+`\\` for \
+`\"` for "
