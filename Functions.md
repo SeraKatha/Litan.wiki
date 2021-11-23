@@ -8,3 +8,15 @@ function name(param1, ...) {
 ```
 
 ### Examples
+```javascript
+function main() {  
+    return "Hello World";
+}
+```
+
+```javascript
+function main() {  
+    var foo = 42;
+    return foo * 10;
+}
+```
