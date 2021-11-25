@@ -1,5 +1,5 @@
 # Streams
-#### ltn::out::std()
+#### ltn::cout()
 Creates a output stream to stdout
 
 ---
