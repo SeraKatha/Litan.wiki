@@ -25,6 +25,11 @@ Rounds numeric value to closest larger integer.
 
 ---
 
+### abs(a)
+Returns the positive absolute value of a numeric value "a".
+
+---
+
 ### sin(a)
 Calculates sin() and returns result as float
 
