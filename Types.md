@@ -1,5 +1,5 @@
 # Primitive
-### int
+## int
 64-bit signed integer in 2's complement format.
 
 ## float 
