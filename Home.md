@@ -6,6 +6,7 @@ Litan wiki and documentation
 - [[If-Else]]
 - [[Loops]]
 - [[Operators]]
+- [[Namespaces]]
 
 ### Standard Library
 - [[IO (Output)]]
