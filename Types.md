@@ -1,12 +1,15 @@
 # Primitive
 ### int
-64-bit signed integer
+64-bit signed integer in 2's complement format.
 
 ## float 
-64-bit i 
+64-bit IEEE-754 double-precision floating point value.
+
+## bool
+Simple boolean value with at least 1 bit.
 
 # Type Promotion
 
 bool < int < float
 
-All primitive operands are promoted to the "highest" necessary Type before any operation. In arithmetic operations boolean varibles are cast at least to an int with true = 1 and false = 0.
+All primitive operands are promoted to the "highest" necessary Type before any operation. In arithmetic operations boolean values are cast to at least int with true = 1 and false = 0.
