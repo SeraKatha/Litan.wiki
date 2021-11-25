@@ -1,0 +1,25 @@
+### min(a, b)
+Returns the lesser of two values.
+Favors "a" in case of a tie.
+---
+### max(a, b)
+Returns the greater of two values.
+Favors "b" in case of a tie.
+---
+### round(a)
+Rounds numeric value to closest integer.
+---
+### floor(a)
+Rounds numeric value to closest smaller integer.
+---
+### ceil(a)
+Rounds numeric value to closest larger integer.
+---
+### sin(a)
+Calculates sin() and returns result as float
+---
+### cos(a)
+Calculates cos() and returns result as float
+---
+### tan(a)
+Calculates tan() and returns result as float
