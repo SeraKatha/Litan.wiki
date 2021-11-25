@@ -2,6 +2,7 @@ Litan wiki and documentation
 ### Language
 - [[Functions]]
 - [[Literals]]
+- [[Types]]
 - [[Variables]]
 - [[If-Else]]
 - [[Loops]]
