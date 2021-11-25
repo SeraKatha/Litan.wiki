@@ -25,6 +25,11 @@ Rounds numeric value to closest larger integer.
 
 ---
 
+### hypos(a, b)
+Solves the Pythagorean Theorem (a^2 + b^2 = c^2) for c
+
+---
+
 ### abs(a)
 Returns the positive absolute value of a numeric value "a".
 
