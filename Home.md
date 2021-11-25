@@ -10,8 +10,8 @@ Litan wiki and documentation
 - [[Namespaces]]
 
 ### Standard Library
-- [[IO (Output)]]
-- [[IO (Input)]]
+- [[io.ltn (Output)]]
+- [[io.ltn (Input)]]
 - [[math.ltn]]
 ### VM
 - [[Garbage Collection]]
