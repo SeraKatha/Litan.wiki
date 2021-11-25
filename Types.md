@@ -1,12 +1,14 @@
 # Primitive
-## int
+### int
 64-bit signed integer in 2's complement format.
 
-## float 
+### float 
 64-bit IEEE-754 double-precision floating point value.
 
-## bool
+### bool
 Simple boolean value with at least 1 bit.
+
+--- 
 
 # Type Promotion
 
