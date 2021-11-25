@@ -19,10 +19,14 @@ namespace foo {
             ...
         }
     }
+    functions fx() {
+        bar::fx();
+    }
 }
 
 function main() {
-    return foo::bar::fx();
+    foo::fx();
+    foo::bar::fx();
 }
 
 ```
