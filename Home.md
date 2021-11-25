@@ -12,6 +12,6 @@ Litan wiki and documentation
 ### Standard Library
 - [[IO (Output)]]
 - [[IO (Input)]]
-
+- [[math.ltn]]
 ### VM
 - [[Garbage Collection]]
