@@ -13,7 +13,13 @@ Simple boolean value with at least 1 bit.
 
 ### String
 ### Array
-Array holding values of mixed types. 
+Array holding values of mixed types.
+
+### IStream
+Input Stream reading from a input source 
+
+### OStream
+Output stream writing to an output target
 
 ---
 
