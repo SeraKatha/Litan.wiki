@@ -30,4 +30,4 @@ function main() {
 }
 
 ```
-
+main() returns 42
