@@ -9,6 +9,13 @@
 Simple boolean value with at least 1 bit.
 
 --- 
+# Objects
+
+### String
+### Array
+Array holding values of mixed types. 
+
+---
 
 # Type Promotion
 
