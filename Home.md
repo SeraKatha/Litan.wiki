@@ -9,6 +9,7 @@ Litan wiki and documentation
 
 ### Standard Library
 - [[IO (Output)]]
+- [[IO (Input)]]
 
 ### VM
 - [[Garbage Collection]]
