@@ -31,7 +31,7 @@ Solves the Pythagorean Theorem (a^2 + b^2 = c^2) for c
 ---
 
 ### sqrt(a, b)
-Returns square root of numeric value as float.
+Returns square-root of numeric value as float.
 
 ---
 
