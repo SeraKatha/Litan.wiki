@@ -2,7 +2,7 @@
 #### ltn::out::std()
 Creates a output stream to stdout
 
-
+---
 ### Functions
 #### ltn::print(stream, value)
 Formats and prints value to stream
