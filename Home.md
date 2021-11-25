@@ -8,7 +8,7 @@ Litan wiki and documentation
 - [[Operators]]
 
 ### Standard Library
-- [[IO]]
+- [[IO (Output)]]
 
 ### VM
 - [[Garbage Collection]]
