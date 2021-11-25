@@ -15,18 +15,18 @@ namespace::function
 ```C++
 namespace foo {
     namespace bar {
-        functions fx() {
-            ...
+        function fx() {
+            return 41;
         }
     }
-    functions fx() {
-        bar::fx();
+    function fx() {
+        return bar::fx() + 1;
     }
 }
 
 function main() {
-    foo::fx();
     foo::bar::fx();
+    return foo::fx();
 }
 
 ```
