@@ -8,7 +8,7 @@ namespace <name> {
 
 ### Use a namespace
 ```C++
-<name>::<function>
+namespace::function
 ```
 
 ### Example
