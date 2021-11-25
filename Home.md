@@ -7,5 +7,8 @@ Litan wiki and documentation
 - [[Loops]]
 - [[Operators]]
 
+### Standard Library
+- [[IO]]
+
 ### VM
 - [[Garbage Collection]]
