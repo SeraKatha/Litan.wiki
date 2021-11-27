@@ -9,6 +9,10 @@ asm sqrt(a) {
 }
 ```
 
-| instructions | description | pops | pushs |
-|-             |-            |-      |-     |
-| add          | Adds two compatible types | 2 | 1 |
+| instructions | Description            | pops | pushs |
+|-             |-                       |-     |-      |
+| add          | + two compatible types | 2    | 1     |
+| sub          | - two compatible types | 2    | 1     |
+| mlt          | * two compatible types | 2    | 1     |
+| div          | / two compatible types | 2    | 1     |
+| mod          | % two compatible types | 2    | 1     |
