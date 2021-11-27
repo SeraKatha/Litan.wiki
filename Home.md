@@ -8,6 +8,7 @@ Litan wiki and documentation
 - [[Loops]]
 - [[Operators]]
 - [[Namespaces]]
+- [[Assembly]]
 
 ### Standard Library
 - [[io.ltn (Output)]]
