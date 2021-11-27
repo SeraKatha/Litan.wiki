@@ -8,3 +8,7 @@ asm sqrt(a) {
     "return"
 }
 ```
+
+| instructions | description | pops | pushs |
+|-             |-            |-      |-     |
+| add          | Adds two compatible types | 2 | 1 |
