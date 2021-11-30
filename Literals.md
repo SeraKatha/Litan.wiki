@@ -37,6 +37,7 @@ function(a, b...) {
 ```
 
 Lambdas are considere literals and can be used like any other litaral.
+The type created by lambdas is a function pointer
 
 They can be returned
 ```
