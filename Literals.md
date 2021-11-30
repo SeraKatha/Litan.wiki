@@ -1,4 +1,4 @@
-In Litan you can use a number of differnt literals.
+In Litan you can use a number of different literals.
 
 ---
 
