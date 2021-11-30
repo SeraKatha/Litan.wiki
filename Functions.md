@@ -39,7 +39,7 @@ If a function does not return anything, null is returned at the end of the funct
 ---
 
 # Functions Pointers
-To create a function pointer to a function the name of function needs to be prefixed with "&" and every parameter need to be replaced with the placeholder "_". A function pointer can be called with [[functional.ltn#ltninvokefx-params|ltn::invoke]]
+To create a function pointer to a function the name of function needs to be prefixed with "&" and every parameter need to be replaced with the placeholder "_". A function pointer can be called with [[functional.ltn#ltninvokefx-params|ltn\:\:invoke]]
 
 ### Example
 `&foo(_,_,_)` creates a function pointer to the foo overload which takes 3 parameter.
