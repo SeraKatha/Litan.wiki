@@ -1,31 +1,31 @@
 # Streams
 
-### ltn::cin()
+### std::cin()
 Creates an input stream connected to stdin
 
 ---
 
 # Functions
-### ltn::read()
+### std::read()
 Reads a single word from stdin until white space
 
-### ltn::read(stream)
+### std::read(stream)
 Reads a single word from stream until white space
 
-### ltn::readln()
+### std::readln()
 Reads a line from stdin until white space
 
-### ltn::readln(stream)
+### std::readln(stream)
 Reads a line from stream until white space
 
-### ltn::readint()
+### std::readint()
 Reads an int from stdin until white space
 
-### ltn::readint(stream)
+### std::readint(stream)
 Reads an int from stream until white space
 
-### ltn::readfloat()
+### std::readfloat()
 Reads a float from stdin until white space
 
-### ltn::readfloat(stream)
+### std::readfloat(stream)
 Reads a float from stream until white space
