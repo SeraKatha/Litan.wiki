@@ -18,6 +18,12 @@ function main() {
 
 ```javascript
 function main() {  
+    std::println("Hello World");
+}
+```
+
+```javascript
+function main() {  
     var foo = 42;
     return foo * 10;
 }
