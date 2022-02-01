@@ -1,17 +1,17 @@
 # Streams
-#### ltn::cout()
+#### std::cout()
 Creates a output stream to stdout
 
 ---
 # Functions
-### ltn::print(stream, value)
+### std::print(stream, value)
 Formats and prints value to stream
 
-### ltn::print(value)
+### std::print(value)
 Formats and print value to stdout
 
-### ltn::println(stream, value)
+### std::println(stream, value)
 Formats and prints value to stream and adds newline ("\n") a the end
 
-### ltn::println(value)
+### std::println(value)
 Formats and prints value to stdout and adds newline ("\n") a the end
