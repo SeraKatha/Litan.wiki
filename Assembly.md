@@ -60,7 +60,7 @@ str : String
 | char_8       | 0x39   | append String + 8 char   | str    | str | 8by  |
 
 ### Algorithms (algorithm)
-The algorithm instruction bind litan functions to c++ algorithms 
+The algorithm instruction binds Litan functions to C++ algorithms 
 | code | Litan stdlib usage   | c++ |
 | -    | -                    | - |
 | 0x01 | std::sort_desc(...)  | std::sort(...) descending |
