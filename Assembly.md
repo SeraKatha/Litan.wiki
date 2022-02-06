@@ -63,8 +63,10 @@ str : String
 The algorithm instruction binds Litan functions to C++ algorithms 
 | code | Litan stdlib usage   | c++ |
 | -    | -                    | - |
-| 0x01 | std::sort_desc(...)  | std::sort(...) descending |
-| 0x02 | std::sort_ascn(...)  | std::sort(...) ascending  |
+| 0x00 | std::sort_ascn(...)  | std::sort(...) descending |
+| 0x01 | std::sort_desc(...)  | std::sort(...) ascending  |
+| 0x02 | std::is_sorted_ascn  | std::is_sorted |
+| 0x03 | std::is_sorted_desc  | std::is_sorted |
 | 0x10 | std::find(...)       | std::find_if(...) behaves like std::find |
 | 0x20 | std::copy_front(...) | std::copy(...)
 | 0x20 | std::copy_back(...)  | std::copy(...)
