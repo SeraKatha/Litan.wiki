@@ -62,6 +62,7 @@ str : String
 Algorithms (algorithm)
 The algorithm instruction bind litan functions to c++ algorithms 
 | code | Litan stdlib usage   | c++ |
+| -    | -                    | - |
 | 0x01 | std::sort_desc(...)  | std::sort(...) descending |
 | 0x02 | std::sort_ascn(...)  | std::sort(...) ascending  |
 | 0x10 | std::find(...)       | std::find(...) implemented with std::find_if |
