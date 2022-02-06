@@ -15,9 +15,15 @@ Litan wiki and documentation
 - [[cast.ltn]]
 - [[chrono.ltn]]
 - [[container.ltn]]
+- [[debug.ltn]]
+- [[error.ltn]]
+- [[functional.ltn]]
 - [[io.ltn (Output)]]
 - [[io.ltn (Input)]]
 - [[math.ltn]]
+- [[range.ltn]]
+- [[type.ltn]]
+- [[utils.ltn]]
 
 ### VM
 - [[Garbage Collection]]
