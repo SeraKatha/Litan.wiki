@@ -58,3 +58,14 @@ str : String
 | char         | 0x37   | append String + 1 char   | str    | str | 1by  |
 | char_4       | 0x38   | append String + 4 char   | str    | str | 4by  |
 | char_8       | 0x39   | append String + 8 char   | str    | str | 8by  |
+
+Algorithms (algorithm)
+The algorithm instruction bind litan functions to c++ algorithms 
+| code | Litan stdlib usage   | c++ |
+| 0x01 | std::sort_desc(...)  | std::sort(...) descending |
+| 0x02 | std::sort_ascn(...)  | std::sort(...) ascending  |
+| 0x10 | std::find(...)       | std::find(...) implemented with std::find_if |
+| 0x20 | std::copy_front(...) | std::copy(...)
+| 0x20 | std::copy_back(...)  | std::copy(...)
+| 0x30 | std::fill(...)       | std::fill(...)
+| 0x40 | std::reverse(...)    | std::reverse(...)
