@@ -11,13 +11,13 @@ asm sqrt(a) {
 
 | Instruction  | opcode | Description              | pops | pushs | args |
 |-             | -      |-                         |-     |-      | -    |
+| | | | | | |
 | System       |        |                          |      |       |      |
-|-             | -      |-                         |-     |-      | -    |
 | exit         | 0x00   | Terminates program       |      |       |      |
 | error        | 0x01   | Terminates program with error | |       |      |
 | state        | 0x02   | Creates debug infos as string | |       |      |
+| | | | | | |
 | Binary ops   |        |                          |      |       |      |
-|-             | -      |-                         |-     |-      | -    |
 | add          | 0x10   | + two compatible values  | 2    | 1     |      |
 | sub          | 0x11   | - two compatible values  | 2    | 1     |      |
 | mlt          | 0x12   | * two compatible values  | 2    | 1     |      |
