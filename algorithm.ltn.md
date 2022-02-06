@@ -2,6 +2,7 @@
 ##### Parameters
 * range: A range or and array
 * fx: Callable type (e.g. FxPtr or External) which takes one parameter
+
 Return value: null
 Description: Calls fx for every element in range
 
