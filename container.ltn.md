@@ -65,7 +65,19 @@ Pops and returns value from Queue or Stack
 Any Value   
 
 **Description**:  
-Returns top value of the Stack.
-Returns front value from Queue.
+Returns top value of the Stack.  
+Returns front value from Queue.  
+
+--- 
+
+### std::contains(map, key)
+**Parameters**:  
+* map: A Map
+
+**Return value**:  
+Bool  
+
+**Description**:  
+Check if a given _key_ is in the _map_
 
 --- 
