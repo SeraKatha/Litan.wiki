@@ -2,7 +2,9 @@
 Parameters
 * x: value convertible to Int
 
-**Return value**: Int  
+**Return value**:  
+Int  
+
 **Description**:  
 An Int is returned unchanged  
 A Float is returned truncated  
@@ -14,7 +16,8 @@ A String is parsed to Int
 **Parameters**
 * x: value convertible to Float
 
-**Return value**: Int  
+**Return value**:  
+Int  
 
 **Description**:  
 An Int is converted to a Float of the same value  
@@ -27,7 +30,8 @@ A String is parsed to Float
 **Parameters**
 * x: value convertible to String
 
-**Return value**: String  
+**Return value**:  
+String  
 
 **Description**:  
 Returns string representation of x. Same as ``"" + x``. 
@@ -38,7 +42,8 @@ Returns string representation of x. Same as ``"" + x``.
 **Parameters**
 * x: value convertible to Bool
 
-**Return value**: Bool  
+**Return value**:  
+Bool  
 
 **Description**:  
 A Bool is returned unchanged.  
@@ -52,7 +57,8 @@ Null is false.
 **Parameters**
 * x: value convertible to Array
 
-**Return value**: Array  
+**Return value**:  
+Array  
 
 **Description**:  
 Extracts the Array from a Range.  
