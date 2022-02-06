@@ -3,7 +3,7 @@ Parameters
 * x: value convertible to Int
 
 **Return value**: Int  
-**Description**:
+**Description**:  
 An Int is returned unchanged  
 A Float is returned truncated  
 A String is parsed to Int  
@@ -15,7 +15,7 @@ A String is parsed to Int
 * x: value convertible to Float
 
 **Return value**: Int  
-**Description**:
+**Description**:  
 An Int is converted to a Float of the same value  
 A Float is returned unchanged  
 A String is parsed to Float  
@@ -27,7 +27,7 @@ A String is parsed to Float
 * x: value convertible to String
 
 **Return value**: String  
-**Description**:
+**Description**:  
 Returns string representation of x. Same as ``"" + x``. 
 
 --- 
@@ -37,8 +37,19 @@ Returns string representation of x. Same as ``"" + x``.
 * x: value convertible to Bool
 
 **Return value**: Bool  
-**Description**:
+**Description**:  
 A Bool is returned unchanged.  
 An Int of value 0 is false and everything else is true.  
 A Float of value 0 is false and everything else is true.  
 Null is false.  
+
+--- 
+
+### std::array(x)
+**Parameters**
+* x: value convertible to Array
+
+**Return value**: Array  
+**Description**:  
+Extracts the Array from a Range.  
+An array is returned unchanged.  
