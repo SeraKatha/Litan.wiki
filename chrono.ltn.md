@@ -1,10 +1,10 @@
 ### std::clock()
 **Parameter**:  
 
-**Return value**
+**Return value**:  
 Reference to a new Clock  
 
-**Description**
+**Description**:  
 Creates a new Clock
 
 ---
@@ -12,10 +12,10 @@ Creates a new Clock
 ### std::to_seconds(clock)
 **Parameter**:  
 
-**Return value**
+**Return value**:  
 Seconds as Double
 
-**Description**
+**Description**:  
 Gets the passed time of the Clock since its creation
 
 ---
@@ -23,8 +23,8 @@ Gets the passed time of the Clock since its creation
 ### std::to_milliseconds(clock)
 **Parameter**:  
 
-**Return value**
+**Return value**:  
 Milliseconds as Double
 
-**Description**
+**Description**:  
 Gets the passed time of the Clock since its creation
