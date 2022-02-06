@@ -11,9 +11,11 @@ Litan wiki and documentation
 - [[Assembly]]
 
 ### Standard Library
+- [[algorithm.ltn]]
+- [[cast.ltn]]
 - [[io.ltn (Output)]]
 - [[io.ltn (Input)]]
 - [[math.ltn]]
-- [[algorithm.ltn]]
+
 ### VM
 - [[Garbage Collection]]
