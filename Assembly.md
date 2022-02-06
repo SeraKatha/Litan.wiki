@@ -59,7 +59,7 @@ str : String
 | char_4       | 0x38   | append String + 4 char   | str    | str | 4by  |
 | char_8       | 0x39   | append String + 8 char   | str    | str | 8by  |
 
-Algorithms (algorithm)
+### Algorithms (algorithm)
 The algorithm instruction bind litan functions to c++ algorithms 
 | code | Litan stdlib usage   | c++ |
 | -    | -                    | - |
