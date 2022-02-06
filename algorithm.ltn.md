@@ -14,7 +14,7 @@ Calls fx for every element in range
 * range: A range or and array
 * start: Start value to add to
 ##### Return
-start + <all elements in range>
+start + _all elements in range_
 ##### Behavior
 Adds all elements to start
 
@@ -24,7 +24,7 @@ Adds all elements to start
 ##### Parameters
 * range: A range or and array
 ##### Return
-0 + <all elements in range>
+0 + _all elements in range_
 ##### Behavior
 Starts with 0 and sums all elements in range.
 
