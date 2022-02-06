@@ -1,4 +1,4 @@
-### std::for_each
+### std::for_each(range, fx)
 Parameters
 * range: A range or and array
 * fx: Callable type (e.g. FxPtr or External) which takes one parameter
@@ -8,7 +8,7 @@ Description: Calls fx for every element in range
 
 ---
 
-### std::sum 
+### std::sum(range, start)
 Parameters
 * range: A range or and array
 * start: Start value to add to
@@ -18,7 +18,7 @@ Description: Adds all elements to start
 
 ---
 
-### std::sum 
+### std::sum(range)
 Parameters
 * range: A range or and array
 
@@ -27,7 +27,7 @@ Description: Starts with 0 and sums all elements in range.
 
 ---
 
-### std::sort_ascn 
+### std::sort_ascn(range)
 Parameters
 * range: A range or and array
 Return value: null  
@@ -35,7 +35,7 @@ Description: Sorts all elements in range in ascending order
 
 ---
 
-### std::sort_desc
+### std::sort_desc(range)
 Parameters
 * range: A range or and array
 
