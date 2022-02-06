@@ -13,6 +13,7 @@ Litan wiki and documentation
 ### Standard Library
 - [[algorithm.ltn]]
 - [[cast.ltn]]
+- [[chrono.ltn]]
 - [[io.ltn (Output)]]
 - [[io.ltn (Input)]]
 - [[math.ltn]]
