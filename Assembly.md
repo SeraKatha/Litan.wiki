@@ -8,15 +8,15 @@ asm sqrt(a) {
     "return"
 }
 ```
-f : Float64
-i : Int64
-u : Uin64
-n : Nulltype
-fx : FunctionPointer
-bo : Bool
+f : Float64  
+i : Int64  
+u : Uin64  
+n : Nulltype  
+fx : FunctionPointer  
+bo : Bool  
 by : Byte
-arr : Array
-str : String
+arr : Array  
+str : String  
 
 | Instruction  | opcode | Description              | pops | pushs | args |
 |-             | -      |-                         |-     |-      | -    |
