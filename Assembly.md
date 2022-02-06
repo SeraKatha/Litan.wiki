@@ -65,7 +65,7 @@ The algorithm instruction binds Litan functions to C++ algorithms
 | -    | -                    | - |
 | 0x01 | std::sort_desc(...)  | std::sort(...) descending |
 | 0x02 | std::sort_ascn(...)  | std::sort(...) ascending  |
-| 0x10 | std::find(...)       | std::find(...) implemented with std::find_if |
+| 0x10 | std::find(...)       | std::find_if(...) |
 | 0x20 | std::copy_front(...) | std::copy(...)
 | 0x20 | std::copy_back(...)  | std::copy(...)
 | 0x30 | std::fill(...)       | std::fill(...)
