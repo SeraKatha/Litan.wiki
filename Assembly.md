@@ -11,6 +11,13 @@ asm sqrt(a) {
 
 | Instruction  | opcode | Description              | pops | pushs | args |
 |-             | -      |-                         |-     |-      | -    |
+| System       |        |                          |      |       |      |
+|-             | -      |-                         |-     |-      | -    |
+| exit         | 0x00   | Terminates program       |      |       |      |
+| error        | 0x01   | Terminates program with error | |       |      |
+| state        | 0x02   | Creates debug infos as string | |       |      |
+| Binary ops   |        |                          |      |       |      |
+|-             | -      |-                         |-     |-      | -    |
 | add          | 0x10   | + two compatible values  | 2    | 1     |      |
 | sub          | 0x11   | - two compatible values  | 2    | 1     |      |
 | mlt          | 0x12   | * two compatible values  | 2    | 1     |      |
@@ -24,3 +31,6 @@ asm sqrt(a) {
 | bgreql       | 0x1a   | >= two compatible values | 2    | 1     |      |
 | shift_l      | 0x1b   | left bit-shift           | 2    | 1     |      |
 | shift_r      | 0x1c   | right bit-shift          | 2    | 1     |      |
+| Unary ops    |        |                          |      |       |      |
+|-             | -      |-                         |-     |-      | -    |
+| neg          | 0x20   | negates value            | 1    | 1     |      |
