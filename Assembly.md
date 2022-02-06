@@ -14,7 +14,7 @@ u : Uin64
 n : Nulltype  
 fx : FunctionPointer  
 bo : Bool  
-by : Byte
+by : Byte  
 arr : Array  
 str : String  
 
