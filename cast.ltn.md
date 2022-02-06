@@ -28,4 +28,17 @@ A String is parsed to Float
 
 **Return value**: String  
 **Description**:
-Returns string representation of x. Same as "" + x. 
+Returns string representation of x. Same as ``"" + x``. 
+
+--- 
+
+### std::bool(x)
+**Parameters**
+* x: value convertible to Bool
+
+**Return value**: Bool  
+**Description**:
+A Bool is returned unchanged.  
+An Int of value 0 is false and everything else is true.  
+A Float of value 0 is false and everything else is true.  
+Null is false.  
