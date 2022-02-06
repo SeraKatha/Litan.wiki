@@ -14,5 +14,6 @@ Litan wiki and documentation
 - [[io.ltn (Output)]]
 - [[io.ltn (Input)]]
 - [[math.ltn]]
+- [[algorithm.ltn]]
 ### VM
 - [[Garbage Collection]]
