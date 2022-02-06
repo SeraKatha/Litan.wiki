@@ -78,6 +78,6 @@ Returns front value from Queue.
 Bool  
 
 **Description**:  
-Check if a given _key_ is in the _map_
+Checks if a given _key_ is in the _map_
 
 --- 
