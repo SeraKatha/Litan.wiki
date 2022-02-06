@@ -40,4 +40,43 @@ Parameters
 * range: A range or and array
 
 Return value: null  
-Description Sorts all elements in range in descending order  
+Description: Sorts all elements in range in descending order  
+
+---
+
+### std::copy_front(range, target)
+Parameters
+* range: A range or and array
+* target: An array
+
+Return value: null  
+Description: Copies all elements in range front of target  
+
+---
+
+### std::copy_back(range, target)
+Parameters
+* range: A range or and array
+* target: An array
+
+Return value: null  
+Description: Copies all elements in range to the back of target  
+
+---
+
+### std::fill(range, value)
+Parameters
+* range: A range or and array
+* target: An arbitrary value
+
+Return value: null  
+Description: Fills the range with value
+
+---
+
+### std::reverse(range)
+Parameters
+* range: A range or and array
+
+Return value: null  
+Description: Reverses the order of all elements in range
