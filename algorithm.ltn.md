@@ -7,7 +7,7 @@
 null  
 
 **Description**  
-Calls fx for every element in range  
+Calls fx for every element in range.  
 
 ---
 
@@ -20,7 +20,7 @@ Calls fx for every element in range
 The calculated sum  
 
 **Description**  
-Adds all elements to start  
+Adds all elements to start.  
 
 ---
 
@@ -44,7 +44,7 @@ Starts with 0 and sums all elements in range.
 null  
 
 **Description**  
-Sorts all elements in range in ascending order  
+Sorts all elements in range in ascending order.  
 
 ---
 
@@ -56,7 +56,7 @@ Sorts all elements in range in ascending order
 null  
 
 **Description**  
-Sorts all elements in range in descending order  
+Sorts all elements in range in descending order.  
 
 ---
 
@@ -93,7 +93,7 @@ Checks if a range or an array is sorted in descending order.
 null  
 
 **Description**  
-Copies all elements in range front of target  
+Copies all elements in range front of target.  
 
 ---
 
@@ -106,20 +106,20 @@ Copies all elements in range front of target
 null  
 
 **Description**  
-Copies all elements in range to the back of target  
+Copies all elements in range to the back of target.  
 
 ---
 
 ### std::fill(range, value)
 **Parameters**
 * range: A range or an array
-* target: An arbitrary value
+* value: An arbitrary value
 
 **Return value**  
 null  
 
 **Description**  
-Fills the range with value
+Fills the range with value.
 
 ---
 
@@ -131,4 +131,4 @@ Fills the range with value
 null  
 
 **Description**  
-Reverses the order of all elements in range
+Reverses the order of all elements in range.
