@@ -1,57 +1,57 @@
 ### std::clock()
-**Parameter**:  
+**Parameters**  
 
-**Return value**:  
+**Return value**  
 Reference to a new Clock  
 
-**Description**:  
+**Description**  
 Creates a new Clock
 
 ---
 
 ### std::to_seconds(clock)
-**Parameter**:
+**Parameters**
 * clock: A Clock
 
-**Return value**:  
+**Return value**  
 Seconds as Float
 
-**Description**:  
+**Description**  
 Gets the passed time of the Clock since its creation
 
 ---
 
 ### std::to_milliseconds(clock)
-**Parameter**:
+**Parameters**
 * clock: A Clock
 
-**Return value**:  
+**Return value**  
 Milliseconds as Float
 
-**Description**:  
+**Description**  
 Gets the passed time of the Clock since its creation
 
 ---
 
 ### std::wait(seconds)
-**Parameter**:
+**Parameters**
 * seconds: seconds as Int or Float
 
-**Return value**:  
+**Return value**  
 null
 
-**Description**:  
+**Description**  
 Waits for a given amount of time.
 
 ---
 
 ### std::wait(seconds, clock)
-**Parameter**:
+**Parameters**
 * seconds: seconds as Int or Float
 * clock: a Clock
 
-**Return value**:  
+**Return value**  
 null
 
-**Description**:  
+**Description**  
 Waits for a given amount of time. Uses passed Clock instead of a default constructed one.
