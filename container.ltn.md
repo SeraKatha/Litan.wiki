@@ -1,32 +1,32 @@
 ### std::queue()
-**Parameters**:  
+**Parameters**  
 
-**Return value**:  
+**Return value**  
 Reference to Queue  
 
-**Description**:  
+**Description**  
 Creates a new and empty Queue  
 
 --- 
 
 ### std::stack()
-**Parameters**:  
+**Parameters**  
 
-**Return value**:  
+**Return value**  
 Reference to Stack  
 
-**Description**:  
+**Description**  
 Creates a new and empty Stack  
 
 --- 
 
 ### std::map()
-**Parameters**:  
+**Parameters**  
 
-**Return value**:  
+**Return value**  
 Reference to Map  
 
-**Description**:  
+**Description**  
 Creates a new and empty Map  
 
 --- 
@@ -36,48 +36,48 @@ Creates a new and empty Map
 * container: A Queue or Stack
 * elem: A value to push
 
-**Return value**:  
+**Return value**  
 null  
 
-**Description**:  
+**Description**  
 Pushes value onto Stack.  
 Pushed value to the end of the Queue
 
 --- 
 
 ### std::pop(container, elem)
-**Parameters**:  
+**Parameters**  
 * container: A Queue or Stack
 
-**Return value**:  
+**Return value**  
 The popped value    
 
-**Description**:  
+**Description**  
 Pops and returns value from Queue or Stack
 
 --- 
 
 ### std::peek(container)
-**Parameters**:  
+**Parameters**  
 * container: A Queue or Stack
 
-**Return value**:  
+**Return value**  
 Any Value   
 
-**Description**:  
+**Description**  
 Returns top value of the Stack.  
 Returns front value from Queue.  
 
 --- 
 
 ### std::contains(map, key)
-**Parameters**:  
+**Parameters**  
 * map: A Map
 
-**Return value**:  
+**Return value**  
 Bool  
 
-**Description**:  
+**Description**  
 Checks if a given _key_ is in the _map_
 
 --- 
