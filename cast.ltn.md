@@ -1,14 +1,14 @@
 ### std::int(x)
-Parameters
+**Parameters**
 * x: value convertible to Int
 
-**Return value**:  
+**Return value**  
 Int  
 
-**Description**:  
-An Int is returned unchanged  
-A Float is returned truncated  
-A String is parsed to Int  
+**Description**  
+An Int is returned unchanged.  
+A Float is returned truncated.  
+A String is parsed to Int.  
 
 --- 
 
@@ -16,13 +16,13 @@ A String is parsed to Int
 **Parameters**
 * x: value convertible to Float
 
-**Return value**:  
-Int  
+**Return value**  
+Float  
 
-**Description**:  
-An Int is converted to a Float of the same value  
-A Float is returned unchanged  
-A String is parsed to Float  
+**Description**  
+An Int is converted to a Float of the same value.  
+A Float is returned unchanged.  
+A String is parsed to Float.  
 
 --- 
 
@@ -30,10 +30,10 @@ A String is parsed to Float
 **Parameters**
 * x: value convertible to String
 
-**Return value**:  
+**Return value**  
 String  
 
-**Description**:  
+**Description**  
 Returns string representation of x. Same as ``"" + x``. 
 
 --- 
@@ -42,10 +42,11 @@ Returns string representation of x. Same as ``"" + x``.
 **Parameters**
 * x: value convertible to Bool
 
-**Return value**:  
+**Return value**  
 Bool  
 
-**Description**:  
+**Description**  
+Decides the truthiness.
 A Bool is returned unchanged.  
 An Int of value 0 is false and everything else is true.  
 A Float of value 0 is false and everything else is true.  
@@ -57,9 +58,9 @@ Null is false.
 **Parameters**
 * x: value convertible to Array
 
-**Return value**:  
+**Return value**  
 Array  
 
-**Description**:  
+**Description**  
 Extracts the Array from a Range.  
 An array is returned unchanged.  
