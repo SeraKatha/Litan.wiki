@@ -16,7 +16,9 @@ Calls fx for every element in range
 * range: A range or an array
 * start: Start value to add to
 
-**Return value**: The calculated sum  
+**Return value**  
+The calculated sum  
+
 **Description**  
 Adds all elements to start  
 
