@@ -28,10 +28,10 @@ Adds all elements to start
 **Parameters**
 * range: A range or an array
 
-**Return value**
+**Return value**  
 The calculated sum  
 
-**Description**
+**Description**  
 Starts with 0 and sums all elements in range.  
 
 ---
