@@ -6,7 +6,7 @@
 **Return value**  
 Return value of _fx_
 
-**Description**
+**Description**  
 Takes a callable function pointer and an array of parameters.
 "ltn::invoke" calls the function and forwards the return value of the call.
 
