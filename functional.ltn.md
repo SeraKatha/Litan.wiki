@@ -12,5 +12,5 @@ Takes a callable function pointer and an array of parameters.
 
 **Example**
 ```c++
-ltn::invoke(&foo(_,_,_), [1,2,3])
+std::invoke(&foo(_,_,_), [1,2,3])
 ```
