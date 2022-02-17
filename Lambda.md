@@ -9,14 +9,18 @@ lambda [_captures..._] (_paramters..._) {
 The capture block [] be omitted if the lambda does not capture any variables.
 Likewise () can be omitted if the lambda does not take paramters
 
-All three are are valid lambdas.
+All 4 are are valid lambdas.
 
 ```javascript
-lambda (_paramters..._) {}
+lambda [] () {}
 ```
 
 ```javascript
-lambda [_captures..._] {}
+lambda () {}
+```
+
+```javascript
+lambda [] {}
 ```
 
 ```javascript
