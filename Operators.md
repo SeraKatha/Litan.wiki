@@ -1,4 +1,4 @@
-# Operator +
+# Binary +
 `a + b`  
 
 ### a and b are both numeric types
@@ -16,11 +16,19 @@ The possible non-string operand is converted into a string.
 ### Incompatible types
 The addition of incompatible types throws an exception.
 
+---
 
-# Operators - * / %
+# Binary - * / %
+`a - b` `a * b` `a / b` `a % b`
 ### a and b are both numeric types
 Corresponding arithmetic operation is performed.
 Type promotion may be applied.
 
 ### Incompatible types
 The addition of incompatible types throws an exception.
+
+---
+
+# Unary -
+`-a`
+Negates an Int or Float
