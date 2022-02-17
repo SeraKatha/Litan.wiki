@@ -37,6 +37,7 @@ The condition must be convertible to true or false e.g. a boolean.
 ---
 
 # while
+
 ```javascript
 while(condition) {
     // some code
@@ -46,9 +47,20 @@ while(condition) {
 ---
 
 # for
+
 ```javascript
 for i (0, 42) {
     // some code
 }
 ```
 "i" can be named anything. A new variable with the specified name is created in the scope of the loop.
+
+---
+# return
+
+```javascript
+function f() {
+    return 42;
+}
+```
+
