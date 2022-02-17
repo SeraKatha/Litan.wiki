@@ -1,12 +1,12 @@
 Litan wiki and documentation
 ### Language
 - [[Functions]]
-- [[If-Else]]
-- [[Loops]]
-- [[Operators]]
 - [[Literals]]
 - [[Variables]]
 - [[Types]]
+- [[Operators]]
+- [[If-Else]]
+- [[Loops]]
 - [[Lambda]]
 - [[Function Pointer]]
 - [[Namespaces]]
