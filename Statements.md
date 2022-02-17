@@ -1,0 +1,39 @@
+# if-else
+The if-else statement works similar to most other programming languages.
+
+```javascript
+if(condition) {
+    // some code
+}
+```
+or
+
+```javascript
+if(condition) {
+    // some code
+}
+else {
+    // some other code
+}
+```
+
+The condition must be convertible to true or false e.g. a boolean.
+
+---
+
+# while
+```javascript
+while(condition) {
+    // some code
+}
+```
+
+---
+
+# for
+```javascript
+for i (0, 42) {
+    // some code
+}
+```
+"i" can be named anything. A new variable with the specified name is created in the scope of the loop.
