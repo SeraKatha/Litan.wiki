@@ -38,7 +38,7 @@ Lambdas are normal expressions/literals.
 Lambdas can be assigned to variables and returned like any other expression or literal.
 ```javascript
 function make_lambda(a) {
-    var fx = [a] {
+    var fx = lambda [a] {
         std::println(a);
     };
     return fx;
@@ -47,7 +47,7 @@ function make_lambda(a) {
 or
 ```javascript
 function make_lambda(a) {
-    return [a] {
+    return lambda [a] {
         std::println(a);
     };
 }
