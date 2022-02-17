@@ -1,6 +1,8 @@
 Litan wiki and documentation
 ### Language
 - [[Functions]]
+- [[Function Pointer]]
+- [[Lambda]]
 - [[Literals]]
 - [[Types]]
 - [[Variables]]
