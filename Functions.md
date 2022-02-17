@@ -11,7 +11,7 @@ The function main() without parameters is the starting point of a Litan program
 
 ### Examples
 ```javascript
-function main() {  
+function hello() {  
     return "Hello World";
 }
 ```
@@ -23,9 +23,8 @@ function main() {
 ```
 
 ```javascript
-function main() {  
-    var foo = 42;
-    return foo * 10;
+function add(a, b) {
+    return a + b;
 }
 ```
 
