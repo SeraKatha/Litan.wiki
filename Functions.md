@@ -1,4 +1,4 @@
-# Functions
+# Function
 A Litan function can be declared in the following form.
 
 ```javascript
