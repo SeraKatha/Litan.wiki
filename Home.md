@@ -1,14 +1,14 @@
 Litan wiki and documentation
 ### Language
 - [[Functions]]
-- [[Function Pointer]]
-- [[Lambda]]
-- [[Literals]]
-- [[Types]]
-- [[Variables]]
 - [[If-Else]]
 - [[Loops]]
 - [[Operators]]
+- [[Literals]]
+- [[Variables]]
+- [[Types]]
+- [[Lambda]]
+- [[Function Pointer]]
 - [[Namespaces]]
 - [[Assembly]]
 
