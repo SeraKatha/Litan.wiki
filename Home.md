@@ -5,7 +5,7 @@ Litan wiki and documentation
 - [[Variables]]
 - [[Types]]
 - [[Operators]]
-- [[Statements]]
+- [[Control Flow]]
 - [[Lambda]]
 - [[Function Pointer]]
 - [[Namespaces]]
