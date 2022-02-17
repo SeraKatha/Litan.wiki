@@ -33,3 +33,10 @@ The addition of incompatible types throws an exception.
 `-a`
 Negates an numeric type (Bool, Int, Float).
 Bools are promoted to Ints.
+
+---
+
+# Unary !
+`!a`
+Logical not operator.
+Non-Bool types are evaluated for truthiness before performing the not operation. 
