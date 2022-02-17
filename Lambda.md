@@ -54,3 +54,5 @@ function make_lambda(a) {
 ```
 
 The type created by a lambda is a functions pointer.
+
+Lambdas can be called with std::invoke.
