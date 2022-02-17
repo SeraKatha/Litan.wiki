@@ -31,4 +31,5 @@ The addition of incompatible types throws an exception.
 
 # Unary -
 `-a`
-Negates an Int or Float
+Negates an numeric type (Bool, Int, Float).
+Bools are promoted to Ints.
