@@ -64,3 +64,5 @@ function f() {
 }
 ```
 
+If a function ends without an explicit return statement null is returned by default.
+
