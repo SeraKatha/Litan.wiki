@@ -17,6 +17,21 @@ else {
 }
 ```
 
+or
+
+```javascript
+if(condition) {
+    // some code
+}
+else if(condition) {
+    // some code
+}
+else {
+    // even more code
+}
+
+```
+
 The condition must be convertible to true or false e.g. a boolean.
 
 ---
