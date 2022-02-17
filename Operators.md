@@ -16,6 +16,7 @@ The possible non-string operand is converted into a string.
 ### Incompatible types
 The addition of incompatible types throws an exception.
 
+
 # Operators - * / %
 ### a and b are both numeric types
 Corresponding arithmetic operation is performed.
