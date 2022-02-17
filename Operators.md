@@ -1,11 +1,14 @@
-# Operator +
+### +
 `a + b`  
 
-### a and b are ints
-Integer addition
+### a and b are both numeric types()
+An arithmetic addition is performed.
+Type promotion may be applied.
 
-### a and b are floats
-Floating point addition
+### At least one operand is an array
+An array concatenation is performed.
+The possible non-array operand is converted into a single element array.
 
-### a and b are arrays
-"a" and "b" are concatenated and a new array is allocated
+### At least one operand is a string
+A string concatenation is performed.
+The possible non-string operand is converted into a string.
