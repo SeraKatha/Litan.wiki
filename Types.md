@@ -8,6 +8,9 @@
 ### bool
 Simple boolean value with at least 1 bit.
 
+### char
+UTF-8 byte.
+
 --- 
 # Objects
 
@@ -25,6 +28,6 @@ Output stream writing to an output target
 
 # Type Promotion
 
-bool < int < float
+bool < char < int < float
 
-All primitive operands are promoted to the "highest" necessary Type before any operation. In arithmetic operations boolean values are cast to at least int with true = 1 and false = 0.
+All primitive operands are promoted to the "highest" necessary Type before any operation. In arithmetic operations boolean and char values are cast to at least int with true = 1 and false = 0 and to the UTF-8 code for chars.
