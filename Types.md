@@ -9,7 +9,7 @@
 Simple boolean value with at least 1 bit.
 
 ### char
-UTF-8 byte.
+8-Bit character
 
 --- 
 # Objects
