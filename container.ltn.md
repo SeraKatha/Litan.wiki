@@ -44,7 +44,7 @@ Creates a new and empty Array
 
 ### std::push(container, elem)
 **Parameters**:  
-* container: A Queue or Stack
+* container: Queue, Stack or Array
 * elem: A value to push
 
 **Return value**  
@@ -52,19 +52,21 @@ null
 
 **Description**  
 Pushes value onto Stack.  
-Pushed value to the end of the Queue
+Pushed value to the end of the Queue.
+Pushes value to the end of the Array.
 
 --- 
 
 ### std::pop(container, elem)
 **Parameters**  
-* container: A Queue or Stack
+* container: Queue, Stack or Array
 
 **Return value**  
 The popped value    
 
 **Description**  
-Pops and returns value from Queue or Stack
+Pops and returns value from a Queue or Stack.
+Removes and return last element of an Array. 
 
 --- 
 
