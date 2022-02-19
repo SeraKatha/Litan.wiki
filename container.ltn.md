@@ -2,7 +2,7 @@
 **Parameters**  
 
 **Return value**  
-Reference to Queue  
+Reference to a new Queue  
 
 **Description**  
 Creates a new and empty Queue  
@@ -13,7 +13,7 @@ Creates a new and empty Queue
 **Parameters**  
 
 **Return value**  
-Reference to Stack  
+Reference to a new Stack  
 
 **Description**  
 Creates a new and empty Stack  
@@ -24,10 +24,21 @@ Creates a new and empty Stack
 **Parameters**  
 
 **Return value**  
-Reference to Map  
+Reference to a new Map  
 
 **Description**  
-Creates a new and empty Map  
+Creates a new and empty Map
+
+--- 
+
+### std::array()
+**Parameters**  
+
+**Return value**  
+Reference to a new Array  
+
+**Description**  
+Creates a new and empty Array 
 
 --- 
 
