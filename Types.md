@@ -1,14 +1,14 @@
 # Primitives
-### int
+### Int
 64-bit signed integer in 2's complement format.
 
-### float 
+### Float 
 64-bit IEEE-754 double-precision floating point value.
 
-### bool
+### Bool
 Simple boolean value with at least 1 bit.
 
-### char
+### Char
 8-Bit character
 
 --- 
