@@ -4,9 +4,9 @@
 `var <name> = <expression>;`  
 
 ##### Examples
-`var foo;` 
-`var foo = 42;`
-`var foo = "Hello World";`
+`var foo;`  
+`var foo = 42;`  
+`var foo = "Hello World";`  
 
 ---
 
