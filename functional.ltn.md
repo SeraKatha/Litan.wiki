@@ -15,5 +15,7 @@ Takes a callable function pointer and an array of parameters.
 std::invoke(&foo(_,_,_), [1,2,3])
 ```
 
+---
+
 ### std::invoke(fx)
 TODO
