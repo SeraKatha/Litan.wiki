@@ -64,3 +64,4 @@ Array
 **Description**  
 Extracts the Array from a Range.  
 An array is returned unchanged.  
+Creates a single element array otherwise.
