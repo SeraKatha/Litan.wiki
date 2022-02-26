@@ -52,3 +52,30 @@ Calculates cos() and returns result as float
 
 ### std::tan(a)
 Calculates tan() and returns result as float
+
+---
+
+### std::log(x, b)
+TODO
+
+---
+
+### ld(x)
+TODO
+
+---
+
+### std::lg(x)
+TODO
+
+---
+
+### std::ln(x)
+TODO
+
+---
+
+### std::pow(b, x)
+TODO
+
+
