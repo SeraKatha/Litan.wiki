@@ -1,6 +1,6 @@
 ### Create a variable
 
-`var <name>;` (default assigned to null) 
+`var <name>;` (default assigned to null)  
 `var <name> = <expression>;`  
 
 ##### Examples
@@ -24,6 +24,6 @@ The name of a variable can used in any expression to read the current value.
 
 ### const
 A local variable can also be declared `const` which triggers a compiler error on reassignment or modification.
-`const foo;`
+`const foo;`  
 `const foo = 42;`  
-`const foo = "Hello World";`
+`const foo = "Hello World";`  
