@@ -1,6 +1,18 @@
+### std::char(x)
+**Parameters**
+* x: value castable to Char
+
+**Return value**  
+Char  
+
+**Description**  
+Casts a numerical type to an 8-bit char  
+
+---
+
 ### std::int(x)
 **Parameters**
-* x: value convertible to Int
+* x: value castable to Int
 
 **Return value**  
 Int  
@@ -14,7 +26,7 @@ A String is parsed to Int.
 
 ### std::float(x)
 **Parameters**
-* x: value convertible to Float
+* x: value castable to Float
 
 **Return value**  
 Float  
@@ -28,7 +40,7 @@ A String is parsed to Float.
 
 ### std::string(x)
 **Parameters**
-* x: value convertible to String
+* x: value castable to String
 
 **Return value**  
 String  
@@ -40,7 +52,7 @@ Returns string representation of x. Same as ``"" + x``.
 
 ### std::bool(x)
 **Parameters**
-* x: value convertible to Bool
+* x: value castable to Bool
 
 **Return value**  
 Bool  
@@ -56,7 +68,7 @@ Null is false.
 
 ### std::array(x)
 **Parameters**
-* x: value convertible to Array
+* x: value castable to Array
 
 **Return value**  
 Array  
