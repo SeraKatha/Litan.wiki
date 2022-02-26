@@ -28,33 +28,5 @@ In Litan you can use a number of different literals.
 
 ---
 
-# Lambdas
-A lambda expression can be created like this
-```
-function(a, b...) {
-    // some code 
-}
-```
-
-Lambdas are considere literals and can be used like any other litaral.
-The type created by lambdas is a function pointer
-
-They can be returned
-```
-return function() {
-    // code here
-};
-```
-
-They can be assigned to variables
-```
-var foo = function() {
-    // code here
-};
-```
-The can be passed to functions
-```
-f(function() {
-    // code here
-});
-```
+# Null
+`null`
