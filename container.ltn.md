@@ -94,3 +94,56 @@ Bool
 Checks if a given _key_ is in the _map_
 
 --- 
+
+### std::size(container)
+<TODO>
+
+---
+
+### std::empty(container)
+<TODO>
+
+--- 
+
+### std::at(container, i)
+<TODO>
+
+---
+
+### std::front(container)
+<TODO>
+
+---
+
+### std::back(container)
+<TODO>
+
+---
+
+### std::insert_front(container, element)
+<TODO>
+
+---
+
+### std::insert_back(container, element)
+<TODO>
+
+---
+
+### std::insert(container, i, element)
+<TODO>
+
+---
+
+### std::remove_front(container)
+<TODO>
+
+---
+
+### std::remove_back(container)
+<TODO>
+
+---
+
+### std::remove(container, i)
+<TODO>
