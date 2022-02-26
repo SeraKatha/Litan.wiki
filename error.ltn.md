@@ -1,7 +1,7 @@
 ### std::error()
-<TODO>
+TODO
 
 ---
 
 ### std::error(msg)
-<TODO>
+TODO
