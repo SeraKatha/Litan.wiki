@@ -96,54 +96,54 @@ Checks if a given _key_ is in the _map_
 --- 
 
 ### std::size(container)
-<TODO>
+TODO
 
 ---
 
 ### std::empty(container)
-<TODO>
+TODO
 
 --- 
 
 ### std::at(container, i)
-<TODO>
+TODO
 
 ---
 
 ### std::front(container)
-<TODO>
+TODO
 
 ---
 
 ### std::back(container)
-<TODO>
+TODO
 
 ---
 
 ### std::insert_front(container, element)
-<TODO>
+TODO
 
 ---
 
 ### std::insert_back(container, element)
-<TODO>
+TODO
 
 ---
 
 ### std::insert(container, i, element)
-<TODO>
+TODO
 
 ---
 
 ### std::remove_front(container)
-<TODO>
+TODO
 
 ---
 
 ### std::remove_back(container)
-<TODO>
+TODO
 
 ---
 
 ### std::remove(container, i)
-<TODO>
+TODO
