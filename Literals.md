@@ -1,5 +1,14 @@
 In Litan you can use a number of different literals.
 
+# Bool
+`true` or `false` 
+
+---
+
+# Char
+A single character between single quotes '
+`'a'` `'X'` `';'`
+
 ---
 
 # Integers (64-bit signed)
