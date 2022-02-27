@@ -1,7 +1,43 @@
 # Binary operators + - * / % << >>
-`a @ b` `a @= b`
+`a @ b`  
+`a @= b`  
 
-Integral: Bool, Char or Int
+### Operator +
+`a + b`  
+`a += b`  
+Addition, String concatenation, Array concatenation  
+
+### Operator -
+`a - b`  
+`a -= b`  
+Subtraction  
+
+### Operator *
+`a * b`  
+`a *= b`  
+Multiplication  
+
+### Operator /
+`a / b`  
+`a /= b`  
+Division  
+
+### Operator %
+`a % b`  
+`a %= b`  
+Modulo  
+
+### Operator <<
+`a << b`  
+`a <<= b` (since 1.1)  
+Bitshift  
+
+### Operator >>
+`a >> b`  
+`a >>= b` (since 1.1)  
+Bitshift  
+
+### Conversion and type table
 
 | Operators | a         | b        | Result |
 |-          |-          |-         |-       |
@@ -10,20 +46,34 @@ Integral: Bool, Char or Int
 | + - * / % | Integral  | Float    | Float  |
 | + - * / % | Float     | Integral | Float  |
 | + - * / % | Float     | Float    | Float  | 
-| +         | String    | ?        | String |
-| +         | Array     | ?        | Array  |
+| +         | String    | Any      | String |
+| +         | Array     | Any      | Array  |
+| +         | Array     | String   | Array  |
+| +         | Any       | String   | String |
+| +         | Any       | Array    | Array  |
+
+Integral: Bool, Char or Int
 
 ---
 
 
-# Unary -
+# Unary operators - !
+`@a`
+
+### Operator -
 `-a`  
-Negates an numeric type (Bool, Int, Float).
-Bools are promoted to Ints.
+Arithmetic Negation  
 
----
+### Operator !
+`!a`
+Logical not
 
-# Unary !
-`!a`  
-Logical not operator.
-Non-Bool types are evaluated for truthiness before performing the not operation. 
+### Conversion and type table
+
+| Operators | a         | Result |
+|-          |-          |-       |
+| -         | Integral  | Int    | 
+| -         | Float     | Float  | 
+| !         | Any       | bool   | 
+
+Integral: Bool, Char or Int
