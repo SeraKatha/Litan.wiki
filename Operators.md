@@ -1,11 +1,13 @@
 # Binary +
 `a + b` `a += b`
 
+Intlike: Bool, Char or Int
+
 |a|b|result|
 |-|-|-|
-| Bool Char Int | Bool Char Int | Int |
-| Bool Char Int | Float | Float |
-| Float | Bool Char Int | Float |
+| Intlike | Intlike | Int |
+| Intlike | Float | Float |
+| Float | Intlike | Float |
 | Float | Float | Float | 
 | String | ? | String |
 | Array | ? | Array |
