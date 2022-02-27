@@ -1,4 +1,4 @@
-# Binary operators + - * / % << >>
+# Binary operators + - * / % << >> < > <= => == != <=> && ||
 `a @ b`  
 `a @= b`  
 
@@ -39,23 +39,25 @@ Bitshift
 
 ### Conversion and type table
 
-| Operators | a         | b        | Result |
-|-          |-          |-         |-       |
-| << >>     | Int       | Int      | Int    | 
-| + - * / % | Integral  | Integral | Int    | 
-| + - * / % | Integral  | Float    | Float  |
-| + - * / % | Float     | Integral | Float  |
-| + - * / % | Float     | Float    | Float  | 
-| +         | String    | Any      | String |
-| +         | Array     | Any      | Array  |
-| +         | Array     | String   | Array  |
-| +         | Any       | String   | String |
-| +         | Any       | Array    | Array  |
+| Operators         | a         | b        | Result |
+|-                  |-          |-         |-       |
+| << >>             | Int       | Int      | Int    | 
+| + - * / %         | Integral  | Integral | Int    | 
+| + - * / %         | Integral  | Float    | Float  |
+| + - * / %         | Float     | Integral | Float  |
+| + - * / %         | Float     | Float    | Float  | 
+| +                 | String    | Any      | String |
+| +                 | Array     | Any      | Array  |
+| +                 | Array     | String   | Array  |
+| +                 | Any       | String   | String |
+| +                 | Any       | Array    | Array  |
+| < > <= => == !=   | Any       | Any      | Bool   | 
+| <=>               | Any       | Any      | Int    |
+| && ||             | Any       | Any      | Bool   |
 
 Integral: Bool, Char or Int
 
 ---
-
 
 # Unary operators - !
 `@a`
@@ -77,3 +79,4 @@ Logical not
 | !         | Any       | bool   | 
 
 Integral: Bool, Char or Int
+
