@@ -84,7 +84,7 @@ Logical or
 | +                 | Any       | String   | String |
 | +                 | Any       | Array    | Array  |
 | < > <= => == !=   | Any       | Any      | Bool   | 
-| && ||             | Any       | Any      | Bool   |
+| && \|\|             | Any       | Any      | Bool   |
 
 Integral: Bool, Char or Int
 
