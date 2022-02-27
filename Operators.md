@@ -1,4 +1,4 @@
-# Binary operators + - * / % << >> < > <= => == != <=> && ||
+# Binary operators + - * / % << >> < > <= => == != && ||
 `a @ b`  
 `a @= b`  
 
@@ -37,6 +37,38 @@ Bitshift
 `a >>= b` (since 1.1)  
 Bitshift  
 
+### Operators < 
+`a < b`   
+Smaller  
+
+### Operators <= 
+`a <= b`   
+Smaller or equal  
+
+### Operators >
+`a > b`   
+Bigger  
+
+### Operators >= 
+`a >= b`   
+Bigger or equal  
+
+### Operators ==
+`a == b`   
+Equal  
+
+### Operators != 
+`a != b`   
+Unequal  
+
+### Operators && 
+`a && b`   
+Logical and  
+
+### Operators || 
+`a || b`   
+Logical or  
+
 ### Conversion and type table
 
 | Operators         | a         | b        | Result |
@@ -52,7 +84,6 @@ Bitshift
 | +                 | Any       | String   | String |
 | +                 | Any       | Array    | Array  |
 | < > <= => == !=   | Any       | Any      | Bool   | 
-| <=>               | Any       | Any      | Int    |
 | && ||             | Any       | Any      | Bool   |
 
 Integral: Bool, Char or Int
