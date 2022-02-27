@@ -37,35 +37,35 @@ Bitshift
 `a >>= b` (since 1.1)  
 Bitshift  
 
-### Operators < 
+### Operator < 
 `a < b`   
 Smaller  
 
-### Operators <= 
+### Operator <= 
 `a <= b`   
 Smaller or equal  
 
-### Operators >
+### Operator >
 `a > b`   
 Bigger  
 
-### Operators >= 
+### Operator >= 
 `a >= b`   
 Bigger or equal  
 
-### Operators ==
+### Operator ==
 `a == b`   
 Equal  
 
-### Operators != 
+### Operator != 
 `a != b`   
 Unequal  
 
-### Operators && 
+### Operator && 
 `a && b`   
 Logical and  
 
-### Operators || 
+### Operator || 
 `a || b`   
 Logical or  
 
