@@ -1,13 +1,13 @@
 # Binary +
 `a + b` `a += b`
 
-Intlike: Bool, Char or Int
+Integral: Bool, Char or Int
 
 |a|b|result|
 |-|-|-|
-| Intlike | Intlike | Int |
-| Intlike | Float | Float |
-| Float | Intlike | Float |
+| Integral | Integral | Int |
+| Integral | Float | Float |
+| Float | Integral | Float |
 | Float | Float | Float | 
 | String | ? | String |
 | Array | ? | Array |
