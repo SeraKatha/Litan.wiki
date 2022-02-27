@@ -1,12 +1,12 @@
 # Binary +
 `a + b` `a += b`
 
-Bool|Char|Int + Bool|Char|Int -> Int
-Bool|Char|Int + Float -> Float
-Float + Bool|Char|Int -> Float
-Float + Float -> Float
-String + ? -> String
-Array + ? -> Array
+- Bool|Char|Int + Bool|Char|Int -> Int  
+- Bool|Char|Int + Float -> Float  
+- Float + Bool|Char|Int -> Float  
+- Float + Float -> Float
+- String + ? -> String
+- Array + ? -> Array
 
 ---
 
