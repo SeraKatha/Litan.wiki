@@ -3,14 +3,15 @@
 
 Integral: Bool, Char or Int
 
-| Operators       | a         | b        | result |
-|-                |-          |-         |-       |
-| + - * / % << >> | Integral  | Integral | Int    |
-| + - * / %       | Integral  | Float    | Float  |
-| + - * / %       | Float     | Integral | Float  |
-| + - * / %       | Float     | Float    | Float  | 
-| +               | String    | ?        | String |
-| +               | Array     | ?        | Array  |
+| Operators | a         | b        | Result |
+|-          |-          |-         |-       |
+| << >>     | Int       | Int      | Int    | 
+| + - * / % | Integral  | Integral | Int    | 
+| + - * / % | Integral  | Float    | Float  |
+| + - * / % | Float     | Integral | Float  |
+| + - * / % | Float     | Float    | Float  | 
+| +         | String    | ?        | String |
+| +         | Array     | ?        | Array  |
 
 ---
 
