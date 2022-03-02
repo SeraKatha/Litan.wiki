@@ -104,7 +104,7 @@ Logical not
 ### Operator ?
 `?a`
 Null test operator  
-Evaluates to true if the expression is not `null`
+Evaluates to true if the expression is not `null`.
 
 ### Conversion and type table
 
