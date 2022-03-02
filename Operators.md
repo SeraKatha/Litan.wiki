@@ -84,7 +84,7 @@ Logical or
 | +                 | Any       | String   | String |
 | +                 | Any       | Array    | Array  |
 | < > <= => == !=   | Any       | Any      | Bool   | 
-| && \|\|             | Any       | Any      | Bool   |
+| && \|\|           | Any       | Any      | Bool   |
 
 Integral: Bool, Char or Int
 
@@ -101,6 +101,11 @@ Arithmetic Negation
 `!a`
 Logical not
 
+### Operator ?
+`?a`
+Null test operator  
+Evaluates to true if the expression is not `null`
+
 ### Conversion and type table
 
 | Operators | a         | Result |
@@ -108,6 +113,7 @@ Logical not
 | -         | Integral  | Int    | 
 | -         | Float     | Float  | 
 | !         | Any       | bool   | 
+| ?         | Any       | bool   | 
 
 Integral: Bool, Char or Int
 
