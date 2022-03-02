@@ -1,3 +1,11 @@
+# Condtional operators c?a:b
+
+### Operator c?a:b (Ternary operator)
+`c?a:b` since (v1.1)  
+Ternary operator
+Evaluates expression a and if c is true. Otherwise b is evaluated.
+
+
 # Binary operators + - * / % << >> < > <= => == != && ||
 `a @ b`  
 `a @= b`  
@@ -102,7 +110,7 @@ Arithmetic Negation
 Logical not
 
 ### Operator ?
-`?a`
+`?a` since (v1.1)  
 Null test operator  
 Evaluates to true if the expression is not `null`.
 
