@@ -3,7 +3,7 @@
 ### Operator c?a:b (Ternary operator)
 `c?a:b` since (v1.1)  
 Ternary operator  
-Evaluates expression a and if c is true. Otherwise b is evaluated.
+Evaluates expression a if c is true. Otherwise b is evaluated.
 
 
 # Binary operators + - * / % << >> < > <= => == != && ||
