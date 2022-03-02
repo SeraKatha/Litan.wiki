@@ -13,7 +13,7 @@ Evaluates to a if a is truthy. If a is false then b is evaluated and returned.
 ### Operator a??b (Null coalescing operator)
 `a??b` since (v1.1)  
 Null coalescing operator  
-Evaluates to a if a is not null. I case a is null the operator evaluates b as an alterantiv
+Evaluates to a if a is not null. I case a is null the operator evaluates b as an alternative.
 
 # Binary operators + - * / % << >> < > <= => == != && ||
 `a @ b`  
