@@ -5,6 +5,11 @@
 Ternary operator  
 Evaluates expression a if c is true. Otherwise b is evaluated.
 
+### Operator a?:b (Elvis operator)
+`a?:b` since (v1.1)  
+Elvis operator  
+Evaluates to a if a is truthy. If a is false then b is evaluated and returned.
+
 
 # Binary operators + - * / % << >> < > <= => == != && ||
 `a @ b`  
