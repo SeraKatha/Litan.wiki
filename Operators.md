@@ -10,6 +10,10 @@ Evaluates expression a if c is true. Otherwise b is evaluated.
 Elvis operator  
 Evaluates to a if a is truthy. If a is false then b is evaluated and returned.
 
+### Operator a??b (Null coalescing operator)
+`a??b` since (v1.1)  
+Null coalescing operator  
+Evaluates a if a is not null. I case a is null the operator evaluates as an alterantiv
 
 # Binary operators + - * / % << >> < > <= => == != && ||
 `a @ b`  
