@@ -98,28 +98,28 @@ Logical or
 
 ### Conversion and type table
 
-| Operators         | a         | b        | Result | Note       |
-|-                  |-          |-         |-       |-           |
-| << >>             | Int       | Int      | Int    |            |
-| + - * / %         | Integral  | Integral | Int    |            |
-| + - * / %         | Integral  | Float    | Float  |            |
-| + - * / %         | Float     | Integral | Float  |            |
-| + - * / %         | Float     | Float    | Float  |            |
-| +                 | String    | String   | String | since v1.1 |
-| +                 | Array     | Array    | Array  | since v1.1 |
-| < > <= => == !=   | Any       | Any      | Bool   |            |
-| < > <= => == !=   | Any       | Any      | int    | since v1.1 |
-| && \|\|           | Any       | Any      | Bool   |            |
-| +                 | String    | Any      | String | until v1.1 |
-| +                 | Array     | Any      | Array  | until v1.1 |
-| +                 | Array     | String   | Array  | until v1.1 |
-| +                 | Any       | String   | String | until v1.1 |
+| Operators         | a         | b        | Result | Note      |
+|-                  |-          |-         |-       |-          |
+| << >>             | Int       | Int      | Int    |           |
+| + - * / %         | Integral  | Integral | Int    |           |
+| + - * / %         | Integral  | Float    | Float  |           |
+| + - * / %         | Float     | Integral | Float  |           |
+| + - * / %         | Float     | Float    | Float  |           |
+| +                 | String    | String   | String | since 1.1 |
+| +                 | Array     | Array    | Array  | since 1.1 |
+| < > <= => == !=   | Any       | Any      | Bool   |           |
+| < > <= => == !=   | Any       | Any      | int    | since 1.1 |
+| && \|\|           | Any       | Any      | Bool   |           |
+| +                 | String    | Any      | String | until 1.1 |
+| +                 | Array     | Any      | Array  | until 1.1 |
+| +                 | Array     | String   | Array  | until 1.1 |
+| +                 | Any       | String   | String | until 1.1 |
 
 Integral: Bool, Char or Int
 
 ---
 
-# Unary operators - !
+# Unary operators - ! ?
 `@a`
 
 ### Operator -
@@ -131,18 +131,18 @@ Arithmetic Negation
 Logical not
 
 ### Operator ?
-`?a` since (v1.1)  
+`?a` (since 1.1)  
 Null test operator  
 Evaluates to true if the expression is not `null`.
 
 ### Conversion and type table
 
-| Operators | a         | Result |
-|-          |-          |-       |
-| -         | Integral  | Int    | 
-| -         | Float     | Float  | 
-| !         | Any       | bool   | 
-| ?         | Any       | bool   | 
+| Operators | a         | Result | Note      |
+|-          |-          |-       |           |
+| -         | Integral  | Int    |           |
+| -         | Float     | Float  |           |
+| !         | Any       | bool   |           |
+| ?         | Any       | bool   | since 1.1 |
 
 Integral: Bool, Char or Int
 
