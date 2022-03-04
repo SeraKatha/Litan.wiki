@@ -88,20 +88,21 @@ Logical or
 
 ### Conversion and type table
 
-| Operators         | a         | b        | Result |
-|-                  |-          |-         |-       |
-| << >>             | Int       | Int      | Int    | 
-| + - * / %         | Integral  | Integral | Int    | 
-| + - * / %         | Integral  | Float    | Float  |
-| + - * / %         | Float     | Integral | Float  |
-| + - * / %         | Float     | Float    | Float  | 
-| +                 | String    | Any      | String |
-| +                 | Array     | Any      | Array  |
-| +                 | Array     | String   | Array  |
-| +                 | Any       | String   | String |
-| +                 | Any       | Array    | Array  |
-| < > <= => == !=   | Any       | Any      | Bool   | 
-| && \|\|           | Any       | Any      | Bool   |
+| Operators         | a         | b        | Result | Note       |
+|-                  |-          |-         |-       |-           |
+| << >>             | Int       | Int      | Int    |            |
+| + - * / %         | Integral  | Integral | Int    |            |
+| + - * / %         | Integral  | Float    | Float  |            |
+| + - * / %         | Float     | Integral | Float  |            |
+| + - * / %         | Float     | Float    | Float  |            |
+| +                 | String    | String   | String | since v1.1 |
+| +                 | Array     | Array    | Array  | since v1.1 |
+| < > <= => == !=   | Any       | Any      | Bool   |            |
+| && \|\|           | Any       | Any      | Bool   |            |
+| +                 | String    | Any      | String | until v1.1 |
+| +                 | Array     | Any      | Array  | until v1.1 |
+| +                 | Array     | String   | Array  | until v1.1 |
+| +                 | Any       | String   | String | until v1.1 |
 
 Integral: Bool, Char or Int
 
