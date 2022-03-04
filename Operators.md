@@ -108,7 +108,7 @@ Logical or
 | +                 | String    | String   | String | since 1.1 |
 | +                 | Array     | Array    | Array  | since 1.1 |
 | < > <= => == !=   | Any       | Any      | Bool   |           |
-| < > <= => == !=   | Any       | Any      | int    | since 1.1 |
+| <=>               | Any       | Any      | int    | since 1.1 |
 | && \|\|           | Any       | Any      | Bool   |           |
 | +                 | String    | Any      | String | until 1.1 |
 | +                 | Array     | Any      | Array  | until 1.1 |
