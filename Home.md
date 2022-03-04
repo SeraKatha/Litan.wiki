@@ -7,6 +7,7 @@ Litan wiki and documentation
 - [[Operators]]
 - [[Control Flow]]
 - [[Lambda]]
+- [[IIFE]]
 - [[Function Pointer]]
 - [[Namespaces]]
 - [[Assembly]]
