@@ -15,7 +15,7 @@ Evaluates to a if a is truthy. If a is false then b is evaluated and returned.
 Null coalescing operator  
 Evaluates to a if a is not null. I case a is null the operator evaluates b as an alternative.
 
-# Binary operators + - * / % << >> < > <= => == != && ||
+# Binary operators + - * / % << >> < > <= => == <=> != && ||
 `a @ b`  
 `a @= b`  
 
@@ -78,6 +78,16 @@ Equal
 `a != b`   
 Unequal  
 
+### Operator <=> 
+`a <=> b` (since 1.1)   
+Three-way comparison operator
+Returns an integer representing the order of the compared values
+| Input  | Result |
+| -      | -      |
+| a < b  | -1     |
+| a > b  | 1      |
+| a == b | 0      |
+
 ### Operator && 
 `a && b`   
 Logical and  
@@ -98,6 +108,7 @@ Logical or
 | +                 | String    | String   | String | since v1.1 |
 | +                 | Array     | Array    | Array  | since v1.1 |
 | < > <= => == !=   | Any       | Any      | Bool   |            |
+| < > <= => == !=   | Any       | Any      | int    | since v1.1 |
 | && \|\|           | Any       | Any      | Bool   |            |
 | +                 | String    | Any      | String | until v1.1 |
 | +                 | Array     | Any      | Array  | until v1.1 |
