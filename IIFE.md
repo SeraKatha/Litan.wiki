@@ -29,4 +29,4 @@ var foo = {
 ```
 
 ### Usage
-An IIFE can be used anywhere where a expression is needed.
+An IIFE can be used anywhere where an expression is needed.
