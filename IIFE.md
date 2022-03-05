@@ -28,3 +28,5 @@ var foo = {
 // foo is asigned to 42 in this example
 ```
 
+### Usage
+An IIFE can be used anywhere where a expression is needed.
