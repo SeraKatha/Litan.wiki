@@ -1,31 +1,126 @@
 # Streams
 
 ### std::cin()
+**Parameters**  
+
+**Return value**  
+IStream
+
+**Description**  
 Creates an input stream connected to stdin
 
 ---
 
-# Functions
-### std::read()
-Reads a single word from stdin until white space
+### std::fin(path)
+**Parameters**  
+path: Path to file as a string
 
-### std::read(stream)
-Reads a single word from stream until white space
+**Return value**  
+IStream
+
+**Description**  
+Creates a filestream to the specified path
+
+---
+
+### std::strin(str) since v1.2
+**Parameters**  
+str: String to initialize string stream
+
+**Return value**  
+IStream
+
+**Description**  
+Creates a new input stringstream
+
+---
+
+### std::read(), std::read_str() since v1.2
+**Parameters**  
+
+**Return value**  
+String  
+
+**Description**  
+Reads a single "word" from stdin. Reads until next white space.  
+
+---
+
+### std::read(stream), std::read_str(stream) since v1.2
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+String  
+
+**Description**  
+Reads a single "word" from passed stream. Reads until next white space.  
+
+--- 
 
 ### std::readln()
-Reads a line from stdin until white space
+**Parameters**  
+
+**Return value**  
+String  
+
+**Description**  
+Reads a single line from stdin.
+
+---
 
 ### std::readln(stream)
-Reads a line from stream until white space
+**Parameters**  
+* stream: an input stream
 
-### std::readint()
-Reads an int from stdin until white space
+**Return value**  
+String  
 
-### std::readint(stream)
-Reads an int from stream until white space
+**Description**  
+Reads a single line from stream.
 
-### std::readfloat()
-Reads a float from stdin until white space
+---
 
-### std::readfloat(stream)
-Reads a float from stream until white space
+### std::read_int()
+**Parameters**  
+
+**Return value**  
+Int  
+
+**Description**  
+Reads a Int from stdin.
+
+---
+
+### std::read_int(stream)
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+Int  
+
+**Description**  
+Reads a Int from stream.
+
+---
+
+### std::read_float()
+**Parameters**  
+
+**Return value**  
+Float  
+
+**Description**  
+Reads a single floating point number from stream.
+
+---
+
+### std::read_float(stream)
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+Float  
+
+**Description**  
+Reads a single floating point number from stream.
