@@ -111,7 +111,7 @@ Reads a Int from stream.
 Float  
 
 **Description**  
-Reads a single floating point number from stream.
+Reads a single floating point number from stdin.
 
 ---
 
@@ -124,3 +124,76 @@ Float
 
 **Description**  
 Reads a single floating point number from stream.
+
+---
+
+### std::read_bool() since v1.2
+**Parameters**  
+
+**Return value**  
+Bool  
+
+**Description**  
+Reads a single boolean from stdin.
+0 and false evaluate to false
+1 and true evaluate to true
+
+---
+
+### std::read_bool(stream) since v1.2
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+Bool  
+
+**Description**  
+Reads a single bool from stream.
+0 and false evaluate to false
+1 and true evaluate to true
+
+---
+
+### std::read_char() since v1.2
+**Parameters**  
+
+**Return value**  
+Char  
+
+**Description**  
+Reads a single character from stdin.
+
+---
+
+### std::read_char(stream) since v1.2
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+Char  
+
+**Description**  
+Reads a single character from stream.
+
+---
+
+### std::read_all() since v1.2
+**Parameters**  
+
+**Return value**  
+String  
+
+**Description**  
+Returns the entire stream buffer of stdin as a string 
+
+---
+
+### std::read_all(stream) since v1.2
+**Parameters**  
+* stream: an input stream
+
+**Return value**  
+String  
+
+**Description**  
+Returns the entire stream buffer as a string 
