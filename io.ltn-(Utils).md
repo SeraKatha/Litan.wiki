@@ -1,4 +1,4 @@
-### std::is_eof(stream) since 1.2
+### std::is_eof(stream)
 **Parameters**
 * stream: stream to check
 
