@@ -22,6 +22,7 @@ Litan wiki and documentation
 - [[functional.ltn]]
 - [[io.ltn (Output)]]
 - [[io.ltn (Input)]]
+- [[io.ltn (Utils)]]
 - [[math.ltn]]
 - [[range.ltn]]
 - [[type.ltn]]
