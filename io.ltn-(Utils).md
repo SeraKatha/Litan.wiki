@@ -1,4 +1,4 @@
-### std::is_eof(stream) since v1.2
+### std::is_eof(stream) since 1.2
 **Parameters**
 * stream: stream to check
 
@@ -10,7 +10,7 @@ Returns true if stream passed EOF.
 
 ---
 
-### std::is_good(stream) since v1.2
+### std::is_good(stream) since 1.2
 * stream: stream to check
 
 **Return value**  
