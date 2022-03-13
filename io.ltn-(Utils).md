@@ -12,6 +12,7 @@ Returns true if stream passed EOF.
 
 ### std::is_good(stream)
 since 1.2  
+**Parameters**
 * stream: stream to check
 
 **Return value**  
