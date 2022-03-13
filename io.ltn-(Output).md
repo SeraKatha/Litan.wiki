@@ -21,7 +21,8 @@ Creates an output stream connected to a file
 
 ---
 
-### std::strout() since 1.2
+### std::strout()
+since 1.2  
 **Parameters**  
 
 **Return value**  

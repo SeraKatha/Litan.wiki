@@ -1,4 +1,5 @@
-### std::mersenne() since 1.3
+### std::mersenne()
+since 1.3  
 **Parameters**  
 
 **Return value**  
@@ -9,7 +10,8 @@ Creates a new mersenne twister RandomEngine
 
 --- 
 
-### std::seed(rng) since 1.3
+### std::seed(rng)
+since 1.3  
 **Parameters**  
 * rng: RandomEngine
 
@@ -21,7 +23,8 @@ Seeds rng with a random seed
 
 --- 
 
-### std::seed(rng, seed) since 1.3
+### std::seed(rng, seed)
+since 1.3  
 **Parameters**  
 * rng: RandomEngine
 * seed: Int
@@ -34,7 +37,8 @@ Seeds rng with a the passed seed
 
 --- 
 
-### std::rand(rng) since 1.3
+### std::rand(rng)
+since 1.3  
 **Parameters**  
 * rng: RandomEngine
 

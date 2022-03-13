@@ -10,7 +10,8 @@ Returns true if stream passed EOF.
 
 ---
 
-### std::is_good(stream) since 1.2
+### std::is_good(stream)
+since 1.2  
 * stream: stream to check
 
 **Return value**  

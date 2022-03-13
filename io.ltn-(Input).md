@@ -23,7 +23,8 @@ Creates a filestream to the specified path
 
 ---
 
-### std::strin(str) since 1.2
+### std::strin(str)
+since 1.2  
 **Parameters**  
 str: String to initialize string stream
 
@@ -35,7 +36,8 @@ Creates a new input stringstream
 
 ---
 
-### std::read(), std::read_str() since 1.2
+### std::read(), std::read_str()
+since 1.2  
 **Parameters**  
 
 **Return value**  
@@ -46,7 +48,8 @@ Reads a single "word" from stdin. Reads until next white space.
 
 ---
 
-### std::read(stream), std::read_str(stream) since 1.2
+### std::read(stream), std::read_str(stream)
+since 1.2  
 **Parameters**  
 * stream: an input stream
 
@@ -127,7 +130,8 @@ Reads a single floating point number from stream.
 
 ---
 
-### std::read_bool() since 1.2
+### std::read_bool()
+since 1.2  
 **Parameters**  
 
 **Return value**  
@@ -140,7 +144,8 @@ Reads a single boolean from stdin.
 
 ---
 
-### std::read_bool(stream) since 1.2
+### std::read_bool(stream)
+since 1.2  
 **Parameters**  
 * stream: an input stream
 
@@ -154,7 +159,8 @@ Reads a single bool from stream.
 
 ---
 
-### std::read_char() since 1.2
+### std::read_char()
+since 1.2  
 **Parameters**  
 
 **Return value**  
@@ -165,7 +171,8 @@ Reads a single character from stdin.
 
 ---
 
-### std::read_char(stream) since 1.2
+### std::read_char(stream)
+since 1.2  
 **Parameters**  
 * stream: an input stream
 
@@ -177,7 +184,8 @@ Reads a single character from stream.
 
 ---
 
-### std::read_all() since 1.2
+### std::read_all()
+since 1.2  
 **Parameters**  
 
 **Return value**  
@@ -188,7 +196,8 @@ Returns the entire stream buffer of stdin as a string
 
 ---
 
-### std::read_all(stream) since 1.2
+### std::read_all(stream)
+since 1.2  
 **Parameters**  
 * stream: an input stream
 
