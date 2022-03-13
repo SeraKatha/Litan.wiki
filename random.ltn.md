@@ -6,7 +6,7 @@ since 1.3
 RandomEngine  
 
 **Description**  
-Creates a new mersenne twister RandomEngine
+Creates a new mersenne twister RandomEngine. The engine is initilized with a random seed.
 
 --- 
 
