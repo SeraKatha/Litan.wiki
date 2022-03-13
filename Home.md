@@ -24,6 +24,7 @@ Litan wiki and documentation
 - [[io.ltn (Input)]]
 - [[io.ltn (Utils)]]
 - [[math.ltn]]
+- [[random.ltn]]
 - [[range.ltn]]
 - [[type.ltn]]
 - [[utils.ltn]]
