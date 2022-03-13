@@ -1,4 +1,4 @@
-### std::mersenne()
+### std::random::mersenne()
 since 1.3  
 **Parameters**  
 
@@ -10,7 +10,7 @@ Creates a new mersenne twister RandomEngine. The engine is initilized with a ran
 
 --- 
 
-### std::seed(rng)
+### std::random::seed(rng)
 since 1.3  
 **Parameters**  
 * rng: RandomEngine
@@ -23,7 +23,7 @@ Seeds rng with a random seed
 
 --- 
 
-### std::seed(rng, seed)
+### std::random::seed(rng, seed)
 since 1.3  
 **Parameters**  
 * rng: RandomEngine
@@ -37,7 +37,7 @@ Seeds rng with a the passed seed
 
 --- 
 
-### std::rand(rng)
+### std::random::rand(rng)
 since 1.3  
 **Parameters**  
 * rng: RandomEngine
@@ -46,4 +46,34 @@ since 1.3
 Int  
 
 **Description**  
-Return a random 64-Bit integer 
+Generates a random 64-Bit integer 
+
+--- 
+
+### std::random::rand:int(rng, min, max)
+since 1.3  
+**Parameters**  
+* rng: RandomEngine
+* min: Int
+* max: Int
+
+**Return value**  
+Int  
+
+**Description**  
+Generates a random integer between min and max
+
+--- 
+
+### std::random::rand_float(rng, min, max)
+since 1.3  
+**Parameters**  
+* rng: RandomEngine
+* min: Float
+* max: Float
+
+**Return value**  
+Float  
+
+**Description**  
+Generates a random float between min and max
