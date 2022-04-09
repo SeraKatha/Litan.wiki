@@ -1,15 +1,44 @@
 ### std::struct()
-TODO
+**Parameters**  
+
+**Return value**  
+Reference to a new Struct  
+
+**Description**  
+Creates a new Struct without members
 
 ---
 
-### std::pair(first, second)
-TODO
+### preset std::mono(value)
+**Parameters**  
+
+**Return value**  
+Reference to a new Struct  
+
+**Description**  
+Creates a new Struct with a single member called value  
+
+---
+
+### preset std::pair(first, second)
+**Parameters**  
+
+**Return value**  
+Reference to a new Struct  
+
+**Description**  
+Creates a new Struct with two members called "first" and "second"  
 
 ---
 
 ### std::null_v()
-TODO
+**Parameters**  
+
+**Return value**  
+null  
+
+**Description**  
+Returns null  
 
 --- 
 
