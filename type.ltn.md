@@ -11,6 +11,7 @@ Creates a new Struct without members
 
 ### preset std::mono(value)
 **Parameters**  
+* value: a single value of any type
 
 **Return value**  
 Reference to a new Struct  
@@ -22,6 +23,8 @@ Creates a new Struct with a single member called value
 
 ### preset std::pair(first, second)
 **Parameters**  
+* first: a value of any type
+* second: a value of any type
 
 **Return value**  
 Reference to a new Struct  
