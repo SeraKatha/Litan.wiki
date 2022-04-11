@@ -29,24 +29,24 @@ function main() {
 ```
 
 ```javascript
-function add(a, b) {
+function add(a, b) const {
     return a + b;
 }
 ```
 
 ```javascript
-function add(a, b) => a + b
+function add(a, b) const private => a + b
 ```
-
----
-
+  
 # Calls
 `foo(42, "Hello World")` The function foo is called with the parameters `42` and `"Hello World"`
+  
 
----
+# Qualifiers
 
-# Return
-A Litan function can return a value with return statement.  
-`return <expression>;`
+### const 
+* No reassingments are allowed inside the function  
+* A const function can only call other const functions  
 
-If a function does not return anything, null is returned at the end of the function by default.
+### private
+* A private function cannot be called from an ouitside namespace  

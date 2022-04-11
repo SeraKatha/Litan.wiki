@@ -75,6 +75,9 @@ for (i : 0 -> 42 : 2) {
 
 # return
 
+A Litan function can return a value with return statement.  
+`return <expression>;`
+
 ```javascript
 function f() {
     return 42;
