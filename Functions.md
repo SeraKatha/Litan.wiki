@@ -9,6 +9,7 @@ function name(param1, ...) {
 ```
 
 Single expression as a body    
+since 1.2
 ```javascript
 function name(param1, ...) => // Expression goes here  
 ```
@@ -43,7 +44,7 @@ function add(a, b) const private => a + b
   
 
 # Qualifiers
-
+since 2.0
 ### const 
 * No reassingments are allowed inside the function  
 * A const function can only call other const functions  
