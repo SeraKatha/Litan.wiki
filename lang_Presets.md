@@ -1,5 +1,5 @@
 # Presets
-
+since 2.0
 Presets are declared at a namespace level and can be used to create structs more easily.  
 
 The following example describes a struct "my_struct" with two member variables "foo" and "bar".  
