@@ -11,6 +11,7 @@ Litan wiki and documentation
 - [[Function-Pointer|lang_Function-Pointer]]
 - [[Namespaces|lang_Namespaces]]
 - [[Assembly|lang_Assembly]]
+- [[Presets|lang_Presets]]
 
 ### Standard Library
 - [[algorithm.ltn|stdlib_algorithm.ltn|]]
