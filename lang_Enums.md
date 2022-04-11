@@ -1,5 +1,5 @@
 # Enums
-since 2.0
+since 2.0  
 ```javascript
 enum my_enum {
 	FOO;

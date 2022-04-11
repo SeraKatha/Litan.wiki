@@ -44,7 +44,7 @@ function add(a, b) const private => a + b
   
 
 # Qualifiers
-since 2.0
+since 2.0  
 ### const 
 * No reassingments are allowed inside the function  
 * A const function can only call other const functions  
