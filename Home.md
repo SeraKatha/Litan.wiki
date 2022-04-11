@@ -1,16 +1,16 @@
 Litan wiki and documentation
 ### Language
-- [[Functions|Functions]]
-- [[Literals|Literals]]
-- [[Variables|Variables]]
-- [[Types|Types]]
-- [[Operators|Operators]]
-- [[Control-Flow|Control-Flow]]
-- [[Lambda|Lambda]]
-- [[IIFE|IIFE]]
-- [[Function-Pointer|Function-Pointer]]
-- [[Namespaces|Namespaces]]
-- [[Assembly|Assembly]]
+- [[Functions|lang_Functions]]
+- [[Literals|lang_Literals]]
+- [[Variables|lang_Variables]]
+- [[Types|lang_Types]]
+- [[Operators|lang_Operators]]
+- [[Control-Flow|lang_Control-Flow]]
+- [[Lambda|lang_Lambda]]
+- [[IIFE|lang_IIFE]]
+- [[Function-Pointer|lang_Function-Pointer]]
+- [[Namespaces|lang_Namespaces]]
+- [[Assembly|lang_Assembly]]
 
 ### Standard Library
 - [[algorithm.ltn|stdlib_algorithm.ltn|]]
