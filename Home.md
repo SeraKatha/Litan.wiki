@@ -13,6 +13,7 @@ Litan wiki and documentation
 - [[Assembly|lang_Assembly]]
 - [[Presets|lang_Presets]]
 - [[Enums|lang_Enums]]
+- [[Defines|lang_Defines]]
 
 ### Standard Library
 - [[algorithm.ltn|stdlib_algorithm.ltn|]]
