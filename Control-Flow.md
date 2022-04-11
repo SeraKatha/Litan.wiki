@@ -47,7 +47,7 @@ while(condition) {
 ---
 
 # for
-
+until 2.0
 ```javascript
 for i (0, 42) {
     // some code
@@ -56,6 +56,23 @@ for i (0, 42) {
 "i" can be named anything. A new variable with the specified name is created in the scope of the loop.
 
 ---
+
+# for
+since 1.0
+```javascript
+for (i : 0 -> 42) {
+    // some code
+}
+```
+```javascript
+for (i : 0 -> 42 : 2) {
+    // some code
+}
+```
+"i" can be named anything. A new variable with the specified name is created in the scope of the loop.
+
+---
+
 # return
 
 ```javascript

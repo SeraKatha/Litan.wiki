@@ -1,13 +1,19 @@
 # Function
-A Litan function can be declared in the following form.
+A Litan function can be declared with one of the following ways.
 
+Statemement block a body  
 ```javascript
 function name(param1, ...) {  
     // Some code here  
 }
 ```
 
-The function main() without parameters is the starting point of a Litan program
+Single expression as a body    
+```javascript
+function name(param1, ...) => // Expression goes here  
+```
+
+The function main() without parameters is the starting point of a Litan program.  
 
 ### Examples
 ```javascript
@@ -26,6 +32,10 @@ function main() {
 function add(a, b) {
     return a + b;
 }
+```
+
+```javascript
+function add(a, b) => a + b
 ```
 
 ---
