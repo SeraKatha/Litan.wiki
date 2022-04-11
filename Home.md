@@ -12,6 +12,7 @@ Litan wiki and documentation
 - [[Namespaces|lang_Namespaces]]
 - [[Assembly|lang_Assembly]]
 - [[Presets|lang_Presets]]
+- [[Enums|lang_Enums]]
 
 ### Standard Library
 - [[algorithm.ltn|stdlib_algorithm.ltn|]]
