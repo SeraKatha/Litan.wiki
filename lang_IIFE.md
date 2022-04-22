@@ -10,7 +10,7 @@ iife {
 
 ### Examples
 ```
-var foo = {
+var foo = iife {
 	var a = 1;
 	var b = 2;
 	var c = 3;
@@ -21,7 +21,7 @@ var foo = {
 
 ```
 var bar = 21;
-var foo = {
+var foo = iife {
 	var factor = 2;
 	return factor * bar;
 };
