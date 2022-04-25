@@ -5,7 +5,7 @@ Litan provides two different switch constructs
 
 ## Switch-Statement
 
-The switch statement is the commonly know switch/case-statement used by many languages.
+The switch statement is the commonly known switch/case-statement used by many languages.
 
 ```javascript
 switch(<expression>) {
