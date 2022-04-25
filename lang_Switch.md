@@ -9,7 +9,7 @@ The switch statement is the commonly know switch/case-statement used by many lan
 
 ```javascript
 switch(<expression>) {
-   case <static expression>: <statement>;
+   case <static_expression>: <statement>;
    ...
    ..
    .
@@ -37,7 +37,7 @@ If the default case is missing null will be returned if no case matches.
 
 ```javascript
 choose(<expression>) {
-   case <static expression>: <expression>; // The ";" is optional
+   case <static_expression>: <expression>; // The ";" is optional
    ...
    ..
    .
