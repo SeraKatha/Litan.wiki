@@ -21,7 +21,7 @@ switch(<expression>) {
 
 ```javascript
 var y = 3;
-switch(x) {
+switch(y) {
     case 1: std::println(41);
     case 3: std::println(1337);
     default: throw "Error";
@@ -49,7 +49,7 @@ choose(<expression>) {
 
 ```javascript
 var y = 3;
-var x = choose(x) {
+var x = choose(y) {
     case 1: 42;
     case 3: 1337;
     default: null;
