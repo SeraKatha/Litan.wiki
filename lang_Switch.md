@@ -1,0 +1,34 @@
+# Switch and Choose
+since 2.1  
+
+Litan provides two different switch constructs
+
+## Switch-Statement
+
+## Choose-Expression
+
+The choose expression the is the same as a switch but as a expression.  
+If the default case is missing null will be returned if no case matches.  
+
+### Syntax 
+
+```javascript
+choose(expression) {
+   case <static expression>: expression; // The ";" is optional
+   ...
+   ..
+   .
+   default: expression // default case is optional
+}
+```
+
+### Example
+
+```javascript
+var y = 3;
+var x = choose(x) {
+    case 1: 42
+    case 3: 1337;
+    default: null
+};
+```
