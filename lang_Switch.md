@@ -5,6 +5,29 @@ Litan provides two different switch constructs
 
 ## Switch-Statement
 
+The switch statement is the commonly know switch/case-statement used by many languages.
+
+```javascript
+switch(<expression>) {
+   case <static expression>: <statement>;
+   ...
+   ..
+   .
+   default: <statement> // default case is optional
+}
+```
+
+### Example
+
+```javascript
+var y = 3;
+switch(x) {
+    case 1: std::println(41);
+    case 3: std::println(1337);
+    default: throw "Error";
+};
+```
+
 ## Choose-Expression
 
 The choose expression the is the same as a switch but as a expression.  
@@ -13,12 +36,12 @@ If the default case is missing null will be returned if no case matches.
 ### Syntax 
 
 ```javascript
-choose(expression) {
-   case <static expression>: expression; // The ";" is optional
+choose(<expression>) {
+   case <static expression>: <expression>; // The ";" is optional
    ...
    ..
    .
-   default: expression // default case is optional
+   default: <expression> // default case is optional
 }
 ```
 
