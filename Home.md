@@ -6,6 +6,7 @@ Litan wiki and documentation
 - [[Types|lang_Types]]
 - [[Operators|lang_Operators]]
 - [[Control-Flow|lang_Control-Flow]]
+- [[Switch/Choose|lang_Switch]]
 - [[Lambda|lang_Lambda]]
 - [[IIFE|lang_IIFE]]
 - [[Function-Pointer|lang_Function-Pointer]]
