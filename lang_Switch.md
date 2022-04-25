@@ -30,7 +30,7 @@ switch(y) {
 
 ## Choose-Expression
 
-The choose expression the is the same as a switch but as a expression.  
+The choose expression the is the same as a switch but as an expression.  
 If the default case is missing null will be returned if no case matches.  
 
 ### Syntax 
