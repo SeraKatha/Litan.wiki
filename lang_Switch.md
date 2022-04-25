@@ -50,8 +50,8 @@ choose(<expression>) {
 ```javascript
 var y = 3;
 var x = choose(x) {
-    case 1: 42
+    case 1: 42;
     case 3: 1337;
-    default: null
+    default: null;
 };
 ```
