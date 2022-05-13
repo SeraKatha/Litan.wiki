@@ -1,3 +1,4 @@
+# THIS WIKI IS NOT CONTINUED! DOCUMENTATION CAN BE FOUND IN THE DOC FOLDER!
 Litan wiki and documentation
 ### Language
 - [[Functions|lang_Functions]]
