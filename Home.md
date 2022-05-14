@@ -1,7 +1,7 @@
 # THIS WIKI IS NOT CONTINUED! DOCUMENTATION CAN BE FOUND IN THE DOC FOLDER!
 Litan wiki and documentation
 ### Language
-- [[Functions|lang_Functions]]
+- [Functions](lang_Functions)
 - [[Literals|lang_Literals]]
 - [[Variables|lang_Variables]]
 - [[Types|lang_Types]]
